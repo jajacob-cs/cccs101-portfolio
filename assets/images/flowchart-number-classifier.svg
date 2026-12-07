@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 740" width="680" height="740" role="img" aria-labelledby="title-num desc-num">
+  <title id="title-num">Even/Odd and Sign Classifier Flowchart</title>
+  <desc id="desc-num">Standard flowchart showing Start, Input integer N, checking if N equals 0, computing remainder N mod 2, outputting Even or Odd, and End.</desc>
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d2a33" />
+    </marker>
+    <style>
+      .term { fill: #0b5563; stroke: #1d2a33; stroke-width: 2; }
+      .term-text { fill: #ffffff; font: 700 15px system-ui, -apple-system, sans-serif; text-anchor: middle; dominant-baseline: central; }
+      .shape { fill: #f1f5f6; stroke: #0b5563; stroke-width: 2; }
+      .decision { fill: #ffffff; stroke: #0b5563; stroke-width: 2.2; }
+      .label { fill: #1d2a33; font: 600 14px system-ui, -apple-system, sans-serif; text-anchor: middle; dominant-baseline: central; }
+      .branch { fill: #9a3412; font: 700 13px system-ui, -apple-system, sans-serif; text-anchor: middle; }
+      .line { fill: none; stroke: #1d2a33; stroke-width: 2; marker-end: url(#arrow2); }
+    </style>
+  </defs>
+
+  <rect width="680" height="740" fill="#ffffff" />
+
+  
+  <rect x="230" y="24" width="140" height="48" rx="24" class="term" />
+  <text x="300" y="48" class="term-text">Start</text>
+
+  <line x1="300" y1="72" x2="300" y2="112" class="line" />
+
+  
+  <polygon points="210,112 420,112 390,168 180,168" class="shape" />
+  <text x="300" y="140" class="label">Input integer N</text>
+
+  <line x1="300" y1="168" x2="300" y2="212" class="line" />
+
+  
+  <polygon points="300,212 410,268 300,324 190,268" class="decision" />
+  <text x="300" y="268" class="label">Is N == 0?</text>
+
+  
+  <line x1="410" y1="268" x2="475" y2="268" class="line" />
+  <text x="440" y="258" class="branch">Yes</text>
+  <polygon points="485,240 650,240 630,296 465,296" class="shape" />
+  <text x="558" y="268" class="label">Output "Zero"</text>
+  <polyline points="558,296 558,680 375,680" class="line" />
+
+  
+  <line x1="300" y1="324" x2="300" y2="372" class="line" />
+  <text x="282" y="348" class="branch">No</text>
+
+  <rect x="185" y="372" width="230" height="52" rx="4" class="shape" />
+  <text x="300" y="398" class="label">remainder = N mod 2</text>
+
+  <line x1="300" y1="424" x2="300" y2="466" class="line" />
+
+  
+  <polygon points="300,466 415,522 300,578 185,522" class="decision" />
+  <text x="300" y="522" class="label">remainder == 0?</text>
+
+  
+  <line x1="185" y1="522" x2="120" y2="522" class="line" />
+  <text x="155" y="512" class="branch">Yes</text>
+  <line x1="120" y1="522" x2="120" y2="576" class="line" />
+  <polygon points="45,576 215,576 195,632 25,632" class="shape" />
+  <text x="120" y="604" class="label">Output "Even"</text>
+
+  
+  <line x1="415" y1="522" x2="465" y2="522" class="line" />
+  <text x="438" y="512" class="branch">No</text>
+  <line x1="465" y1="522" x2="465" y2="576" class="line" />
+  <polygon points="390,576 550,576 530,632 370,632" class="shape" />
+  <text x="460" y="604" class="label">Output "Odd"</text>
+
+  
+  <polyline points="120,632 120,680 225,680" class="line" />
+  <polyline points="460,632 460,654 300,654 300,656" class="line" />
+
+  
+  <rect x="230" y="656" width="140" height="48" rx="24" class="term" />
+  <text x="300" y="680" class="term-text">End</text>
+</svg>
