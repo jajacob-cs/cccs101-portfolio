@@ -1,7 +1,7 @@
 # CCCS 101 E-Portfolio
 
 - **Student:** James Rafael Jacob
-- **Section:** CS 1A
+- **Section:** BSCS 1A
 - **GitHub repository:** https://github.com/jajacob-cs/cccs101-portfolio
 - **Live site:** https://jajacob-cs.github.io/cccs101-portfolio/
 
