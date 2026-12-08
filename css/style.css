@@ -59,12 +59,8 @@ dd { margin: 0 0 0.75rem; }
 /* 2. SKIP LINK AND FOCUS (E4) */
 .skip-link {
   position: absolute;
-  left: -9999px;
-}
-
-.skip-link:focus {
+  top: -100px;
   left: 1rem;
-  top: 1rem;
   padding: 0.5rem 1rem;
   background: var(--color-text);
   color: var(--color-bg);
@@ -72,6 +68,10 @@ dd { margin: 0 0 0.75rem; }
   text-decoration: none;
   border-radius: var(--radius);
   font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 1rem;
 }
 
 a:focus-visible,
