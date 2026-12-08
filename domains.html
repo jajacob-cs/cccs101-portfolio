@@ -10,13 +10,13 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title">James Rafael Jacob</p>
+    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" aria-current="page">Domains</a></li>
+        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -24,73 +24,109 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-    <h1>Computing Domains</h1>
+    <h1>Computing in Society and Local Communities</h1>
     <p>
-      In <strong>CCCS 101</strong>, we examined how core disciplines within computer science connect hardware, software, data, and human interaction to solve real-world problems.
+      Computing extends far beyond software companies—it supports public health, disaster preparedness, agriculture, and local civic services across Camarines Sur.
     </p>
 
-    <section class="card-grid" aria-label="Core computing domains">
-      <article class="card">
-        <h2>Algorithms &amp; Programming</h2>
-        <p>
-          Designing step-by-step procedures, decision branches, and loops using flowcharts and pseudocode before translating logic into executable code.
-        </p>
-      </article>
+    <!-- C1: APPLIED FIELDS -->
+    <section id="applied-fields" aria-labelledby="fields-heading">
+      <h2 id="fields-heading">Applied Fields Outside Computing</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Disaster Risk Reduction &amp; Early Warning</h3>
+          <p>
+            <strong>What computing does:</strong> Automated weather stations, geographic information systems (GIS), and SMS broadcast platforms collect rainfall and river-level telemetry to model flood risks and send real-time alerts.
+          </p>
+          <p>
+            <strong>Why it matters here:</strong> Because the Bicol Region and Iriga City experience frequent typhoons and heavy monsoon rains, accurate early-warning data gives barangay officials and families critical hours to evacuate safely.
+          </p>
+        </article>
 
-      <article class="card">
-        <h2>Computer Systems &amp; Architecture</h2>
-        <p>
-          Understanding how hardware components (CPU, memory, storage, and I/O) interact with operating systems to execute instructions efficiently.
-        </p>
-      </article>
-
-      <article class="card">
-        <h2>Web Technologies &amp; Accessibility</h2>
-        <p>
-          Building structured, semantic documents with HTML5, styling responsive layouts with CSS3, and ensuring inclusive access under WCAG guidelines.
-        </p>
-      </article>
-
-      <article class="card">
-        <h2>Data &amp; Information Management</h2>
-        <p>
-          Organizing, validating, and querying structured records while protecting data integrity, security, and user privacy.
-        </p>
-      </article>
+        <article class="card">
+          <h3>Precision Agriculture &amp; Supply Logistics</h3>
+          <p>
+            <strong>What computing does:</strong> Soil-moisture sensors, mobile market-price trackers, and digital inventory databases help farmers schedule irrigation, reduce fertilizer waste, and connect directly with regional buyers.
+          </p>
+          <p>
+            <strong>Why it matters here:</strong> Rice and vegetable farming sustain many households in Camarines Sur, and data-driven crop planning protects yields against unpredictable weather shifts.
+          </p>
+        </article>
+      </div>
     </section>
 
-    <section aria-labelledby="domain-comparison-heading">
-      <h2 id="domain-comparison-heading">Domain Summary &amp; Portfolio Application</h2>
-      <div class="table-scroll">
+    <!-- C2 & C3: EMERGING TECHNOLOGY -->
+    <section id="emerging-tech" aria-labelledby="emerging-heading">
+      <h2 id="emerging-heading">Emerging Technology: Internet of Things (IoT) Environmental Sensors</h2>
+      <p>
+        The Internet of Things (IoT) connects physical sensors and microcontrollers to the internet so they can measure real-world conditions and share data automatically. In environmental monitoring, low-power IoT nodes measure water levels, rainfall volume, and soil moisture every few minutes without needing manual readings. That telemetry is transmitted to cloud dashboards where local responders can spot dangerous trends early. While IoT networks improve response speed, they also require reliable connectivity and strong security controls so sensor data cannot be spoofed or disrupted.
+      </p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="iot-table-caption">
         <table>
-          <caption>How CCCS 101 computing domains appear in this e-portfolio</caption>
+          <caption id="iot-table-caption">Benefits and risks of IoT environmental monitoring in local communities</caption>
           <thead>
             <tr>
-              <th scope="col">Domain</th>
-              <th scope="col">Core Focus</th>
-              <th scope="col">Applied Artifact</th>
+              <th scope="col">Dimension</th>
+              <th scope="col">Benefit</th>
+              <th scope="col">Risk</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Algorithms</th>
-              <td>Control flow, branching, and iteration</td>
-              <td>Redrawn flowcharts on the Projects page</td>
+              <th scope="row">Public Safety</th>
+              <td>Continuous water-level alerts warn flood-prone barangays minutes after heavy upstream rainfall.</td>
+              <td>Cellular or power outages during severe storms can interrupt sensor transmissions when alerts are needed most.</td>
             </tr>
             <tr>
-              <th scope="row">Web Engineering</th>
-              <td>Semantic HTML5, CSS tokens, and 320 px responsiveness</td>
-              <td>Six-page portfolio site and shared stylesheet</td>
-            </tr>
-            <tr>
-              <th scope="row">Software Practices</th>
-              <td>Version control, atomic commits, and QA testing</td>
-              <td>Git commit history and bug-fix verification</td>
+              <th scope="row">Data Integrity &amp; Cost</th>
+              <td>Low-cost microcontrollers automate measurements that previously required manual field visits.</td>
+              <td>Unencrypted sensor nodes or weak default passwords expose municipal dashboards to false data injection.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
+
+    <!-- C4: LOCAL TECHNOLOGY NEED -->
+    <section id="local-needs" aria-labelledby="local-heading">
+      <h2 id="local-heading">Local Technology Need: Barangay Flood &amp; Evacuation Advisory Portal</h2>
+      <h3>The need</h3>
+      <p>
+        During severe weather events in Iriga City, residents often rely on scattered social media posts to check which barangay roads are passable and which evacuation centers still have available space.
+      </p>
+      <h3>Who is affected</h3>
+      <p>
+        Commuters, students, families living near low-lying riverbanks, and barangay emergency volunteers are directly affected when shelter capacity and road-closure updates are delayed or fragmented.
+      </p>
+      <h3>A computing solution</h3>
+      <p>
+        A lightweight, mobile-first web portal backed by a simple database would allow authorized barangay coordinators to update road passability and evacuation center occupancy in real time, designed to load quickly even on slow mobile data connections.
+      </p>
+      <h3>A risk to manage</h3>
+      <p>
+        Unauthorized edits or outdated status entries could misdirect residents toward full shelters or flooded routes, so the system must enforce role-based authentication and display clear timestamps on every update.
+      </p>
+    </section>
+
+    <!-- C5: SOURCES -->
+    <aside aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Sources &amp; References</h2>
+      <ul>
+        <li>
+          <cite>Project NOAH (Nationwide Operational Assessment of Hazards)</cite> &mdash;
+          <a href="https://noah.up.edu.ph/" target="_blank" rel="noopener noreferrer">UP Resilience Institute Hazard Maps</a>
+        </li>
+        <li>
+          <cite>PAGASA Flood Forecasting and Warning System</cite> &mdash;
+          <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Official Portal</a>
+        </li>
+        <li>
+          <cite>IoT Security Foundation Best Practice Guidelines</cite> &mdash;
+          <a href="https://www.iotsecurityfoundation.org/" target="_blank" rel="noopener noreferrer">IoT Security Foundation</a>
+        </li>
+      </ul>
+    </aside>
   </main>
 
   <footer class="site-footer">
