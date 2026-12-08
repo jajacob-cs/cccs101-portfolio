@@ -19,3 +19,9 @@
 - `assets/images/flowchart-grade-calculator.svg`: Control-flow diagram for the grade evaluation algorithm
 - `assets/images/flowchart-number-classifier.svg`: Decision-branching flowchart for the even/odd and sign classifier
 - `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram
+
+## Quality Assurance & Release (`v1.0`)
+- **HTML & CSS Validation:** All 6 HTML pages (`index.html`, `about.html`, `projects.html`, `domains.html`, `reflections.html`, `contact.html`) and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
+- **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content links, labeled form controls, and visible keyboard focus indicators).
+- **Responsive Design:** Tested across desktop (`1280 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
+- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v1.0`.
