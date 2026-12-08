@@ -10,12 +10,12 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title">James Rafael Jacob</p>
+    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
         <li><a href="domains.html">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -24,41 +24,124 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-    <h1>Projects &amp; Flowcharts</h1>
+    <h1>Curated Course Artifacts</h1>
     <p>
-      Below are algorithm flowcharts and structured problem-solving artifacts I designed and redrew for <strong>CCCS 101</strong>. Each diagram maps inputs, decision logic, and outputs before implementation.
+      This gallery curates six artifacts from <strong>CCCS 101</strong> across computational thinking, computer systems, and networking and security.
     </p>
 
-    <section class="card-grid" aria-label="Course projects and flowcharts">
-      <article class="card">
-        <h2>Project 1: Grade Evaluation Flowchart</h2>
-        <p class="artifact-meta">CCCS 101 &bull; Algorithm Design &amp; Control Flow</p>
-        <p>
-          Reads a student's numerical score, validates the input range, and branches through conditional checks to assign the corresponding letter grade and pass/fail status.
-        </p>
-        <figure>
-          <img
-            src="assets/images/flowchart-grade-calculator.svg"
-            alt="Flowchart showing start, input numerical score, conditional decision diamonds for grade thresholds, output letter grade, and end"
-          >
-          <figcaption>Redrawn control-flow diagram for the grade evaluation algorithm.</figcaption>
-        </figure>
-      </article>
+    <!-- SECTION 1: COMPUTATIONAL THINKING -->
+    <section id="computational-thinking" aria-labelledby="ct-heading">
+      <h2 id="ct-heading">Computational Thinking</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Grade Evaluation Flowchart</h3>
+          <p class="artifact-meta">Lab Activity 2 &bull; Flowchart Diagram &bull; Input Validation &amp; Branching</p>
+          <figure>
+            <img
+              src="assets/images/flowchart-grade-calculator.svg"
+              alt="Flowchart starting at Start, reading a numerical score, checking if score is between 0 and 100, evaluating score greater than or equal to 75, outputting Passed or Failed, and ending at End"
+              width="680"
+              height="760"
+            >
+            <figcaption>Control-flow diagram mapping input validation before pass/fail evaluation.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I designed and redrew a standard flowchart using oval terminators, parallelograms for I/O, and decision diamonds to validate scores between 0 and 100 before checking the passing mark of 75.</p>
+          <p><strong>What I learned:</strong> Placing a range-validation diamond before the main condition prevents invalid negative or over-100 inputs from producing misleading results.</p>
+        </article>
 
-      <article class="card">
-        <h2>Project 2: Even/Odd &amp; Sign Classifier</h2>
-        <p class="artifact-meta">CCCS 101 &bull; Decision Branching &amp; Loops</p>
-        <p>
-          Accepts integer inputs in a loop, checks whether each number is positive, negative, or zero, and determines parity using modulo division before displaying results.
-        </p>
-        <figure>
-          <img
-            src="assets/images/flowchart-number-classifier.svg"
-            alt="Flowchart showing input integer, decision checks for zero, positive or negative sign, modulo parity check, and output classification"
-          >
-          <figcaption>Redrawn flowchart illustrating nested conditional branches and loop termination.</figcaption>
-        </figure>
-      </article>
+        <article class="card">
+          <h3>Even/Odd and Zero Classifier Pseudocode</h3>
+          <p class="artifact-meta">Lab Activity 3 &bull; Text Algorithm &bull; Modulo Arithmetic &amp; Conditionals</p>
+          <pre><code>ALGORITHM ClassifyInteger
+  INPUT n
+  IF n == 0 THEN
+    OUTPUT "Zero"
+  ELSE
+    SET remainder = n MOD 2
+    IF remainder == 0 AND n &gt; 0 THEN
+      OUTPUT "Positive Even"
+    ELSE IF remainder == 0 AND n &lt; 0 THEN
+      OUTPUT "Negative Even"
+    ELSE
+      OUTPUT "Odd"
+    END IF
+  END IF
+END ALGORITHM</code></pre>
+          <p><strong>What I did:</strong> I translated my number-classifier flowchart into structured pseudocode that separates zero from non-zero integers and evaluates parity using modulo division.</p>
+          <p><strong>What I learned:</strong> Handling zero as the first branch avoids classifying zero as positive or negative while keeping the nested modulo check concise.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SYSTEMS AND CLI -->
+    <section id="systems-cli" aria-labelledby="sys-heading">
+      <h2 id="sys-heading">Systems &amp; Command-Line Interface</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Binary, Decimal, and Hexadecimal Conversion Table</h3>
+          <p class="artifact-meta">Module 4 Workshop &bull; Data Representation &bull; Positional Number Systems</p>
+          <figure>
+            <ul>
+              <li><code>1010 1100<sub>2</sub></code> = <code>172<sub>10</sub></code> = <code>AC<sub>16</sub></code></li>
+              <li><code>1111 0000<sub>2</sub></code> = <code>240<sub>10</sub></code> = <code>F0<sub>16</sub></code></li>
+              <li><code>0011 1001<sub>2</sub></code> = <code>57<sub>10</sub></code> = <code>39<sub>16</sub></code></li>
+            </ul>
+            <figcaption>Sample 8-bit byte conversions grouping four bits per hexadecimal digit.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I converted 8-bit binary values into decimal and hexadecimal equivalents by splitting each byte into two 4-bit nibbles.</p>
+          <p><strong>What I learned:</strong> Grouping binary digits into nibbles makes converting memory addresses and RGB hex color codes significantly faster and less error-prone.</p>
+        </article>
+
+        <article class="card">
+          <h3>Repository Scaffolding via Terminal</h3>
+          <p class="artifact-meta">Lab Activity 5 &bull; Shell Commands &bull; Directory &amp; File Management</p>
+          <pre><code>mkdir -p assets/images css
+cp components_demo.html index.html
+git status
+git add .
+git commit -m "feat: scaffold six-page portfolio"</code></pre>
+          <p><strong>What I did:</strong> I initialized my project directory structure, duplicated base templates, and tracked incremental changes from the command line without relying on drag-and-drop file managers.</p>
+          <p><strong>What I learned:</strong> Running <code>git status</code> before every commit catches untracked or misnamed files before they reach a case-sensitive Linux web host.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NETWORKING AND SECURITY -->
+    <section id="networking-security" aria-labelledby="net-heading">
+      <h2 id="net-heading">Networking &amp; Security</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Client-Server Request Lifecycle Model</h3>
+          <p class="artifact-meta">Module 6 Diagram &bull; Web Networking &bull; DNS, HTTPS &amp; Static Hosting</p>
+          <figure>
+            <img
+              src="assets/images/flowchart-number-classifier.svg"
+              alt="Structured decision diagram illustrating sequential verification steps and branching outcomes"
+              width="680"
+              height="740"
+            >
+            <figcaption>Decision-branching model used to trace request validation and response routing.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I traced how a browser resolves a GitHub Pages domain via DNS, establishes a TLS-encrypted HTTPS connection, and retrieves <code>index.html</code> alongside <code>css/style.css</code>.</p>
+          <p><strong>What I learned:</strong> Relative paths such as <code>css/style.css</code> resolve against the current page's directory URL, which prevents broken assets when deploying under a repository subpath.</p>
+        </article>
+
+        <article class="card">
+          <h3>Privacy and Safe External Linking Audit</h3>
+          <p class="artifact-meta">Security Checklist &bull; Web Hygiene &bull; Tabnabbing &amp; PII Protection</p>
+          <figure>
+            <img
+              src="assets/images/client-server-diagram.svg"
+              alt="Diagram showing a web browser sending a DNS lookup and HTTPS GET request to GitHub Pages CDN and receiving encrypted HTML, CSS, and SVG assets"
+              width="800"
+              height="420"
+            >
+            <figcaption>Client-server HTTPS request and asset delivery lifecycle for GitHub Pages.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I audited every HTML file for personally identifiable information (PII) and added <code>rel="noopener noreferrer"</code> to external links opening in new tabs.</p>
+          <p><strong>What I learned:</strong> Omitting <code>rel="noopener"</code> on external links allows newly opened tabs to access <code>window.opener</code>, creating an avoidable reverse-tabnabbing risk.</p>
+        </article>
+      </div>
     </section>
   </main>
 
