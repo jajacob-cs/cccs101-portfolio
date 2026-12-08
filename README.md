@@ -17,7 +17,6 @@
 - `css/style.css`: Single external stylesheet with `:root` design tokens, skip link, `:focus-visible` outlines, `prefers-reduced-motion` support, and `320 px` mobile responsiveness
 - `assets/images/profile-avatar.svg`: Illustrated monogram avatar for `about.html`
 - `assets/images/flowchart-grade-calculator.svg`: Control-flow diagram for the grade evaluation algorithm
-- `assets/images/flowchart-number-classifier.svg`: Decision-branching flowchart for the even/odd and sign classifier
 - `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram
 
 ## Quality Assurance & Release (`v1.0`)
