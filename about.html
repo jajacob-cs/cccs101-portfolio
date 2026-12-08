@@ -10,11 +10,11 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title">James Rafael Jacob</p>
+    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="about.html" class="active" aria-current="page">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="domains.html">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
@@ -25,23 +25,49 @@
 
   <main id="main-content" tabindex="-1">
     <h1>About</h1>
-    <section class="profile">
+
+    <section class="profile" aria-labelledby="bio-heading">
+      <img
+        src="assets/images/profile-avatar.svg"
+        alt="Illustrated monogram avatar for James Rafael Jacob"
+        width="240"
+        height="240"
+      >
       <div>
-        <h2>James Rafael Jacob</h2>
+        <h2 id="bio-heading">James Rafael Jacob</h2>
         <p>
-          I am a Computer Science student currently completing <strong>CCCS 101</strong>. My academic focus centers on building a strong foundation in computational thinking, structured problem-solving, and standards-compliant web development.
+          I am a first-year Computer Science student in <strong>CCCS 101</strong> at Camarines Sur Polytechnic Colleges. My coursework focuses on computational thinking, computer systems, networking fundamentals, and accessible front-end web development.
         </p>
-        <p>
-          Through this e-portfolio, I document my progression from designing algorithm flowcharts and exploring core computing domains to writing semantic HTML5, responsive CSS, and clean, atomic Git version histories.
-        </p>
-        <h3>Technical Interests</h3>
-        <ul>
-          <li>Semantic web architecture and accessible user interface design (WCAG)</li>
-          <li>Algorithmic logic, flowcharts, and structured programming</li>
-          <li>Version control workflows with Git and GitHub</li>
-        </ul>
+        <dl>
+          <dt>Program</dt>
+          <dd>Bachelor of Science in Computer Science (BSCS)</dd>
+          <dt>Year and Section</dt>
+          <dd>1st Year &mdash; CS 1A</dd>
+          <dt>Hometown</dt>
+          <dd>Iriga City, Camarines Sur</dd>
+          <dt>Interests</dt>
+          <dd>Semantic HTML5, WCAG accessibility, algorithm design, and version control</dd>
+        </dl>
       </div>
     </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills Developed</h2>
+      <ul>
+        <li>Semantic HTML5 structure and WCAG 2.2 keyboard accessibility</li>
+        <li>Responsive CSS3 with custom design tokens and Flexbox/Grid layouts</li>
+        <li>Algorithmic flowcharting and pseudocode trace tables</li>
+        <li>Command-line navigation and file management in Linux/PowerShell</li>
+        <li>Atomic version control and release tagging with Git and GitHub</li>
+      </ul>
+    </section>
+
+    <aside aria-labelledby="goals-heading">
+      <h2 id="goals-heading">Academic Goals</h2>
+      <p>
+        My goal for my first year is to master structured problem-solving before writing code and to build software that remains accessible on any device or assistive technology.
+      </p>
+    </aside>
   </main>
 
   <footer class="site-footer">
