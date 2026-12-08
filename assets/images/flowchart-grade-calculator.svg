@@ -1,78 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 740" width="680" height="740" role="img" aria-labelledby="title-num desc-num">
-  <title id="title-num">Even/Odd and Sign Classifier Flowchart</title>
-  <desc id="desc-num">Standard flowchart showing Start, Input integer N, checking if N equals 0, computing remainder N mod 2, outputting Even or Odd, and End.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 940" width="840" height="940" role="img" aria-labelledby="flowchart-title flowchart-desc">
+  <title id="flowchart-title">Grade Evaluation Flowchart</title>
+  <desc id="flowchart-desc">Flowchart starting at Start, reading a numerical score, checking if score is less than 0 or greater than 100, outputting Invalid score if true, or checking if score is greater than or equal to 75 to output Passed or Failed before reaching End.</desc>
+
   <defs>
-    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d2a33" />
-    </marker>
     <style>
-      .term { fill: #0b5563; stroke: #1d2a33; stroke-width: 2; }
-      .term-text { fill: #ffffff; font: 700 15px system-ui, -apple-system, sans-serif; text-anchor: middle; dominant-baseline: central; }
-      .shape { fill: #f1f5f6; stroke: #0b5563; stroke-width: 2; }
-      .decision { fill: #ffffff; stroke: #0b5563; stroke-width: 2.2; }
-      .label { fill: #1d2a33; font: 600 14px system-ui, -apple-system, sans-serif; text-anchor: middle; dominant-baseline: central; }
-      .branch { fill: #9a3412; font: 700 13px system-ui, -apple-system, sans-serif; text-anchor: middle; }
-      .line { fill: none; stroke: #1d2a33; stroke-width: 2; marker-end: url(#arrow2); }
+      .bg { fill: #ffffff; }
+      .terminator { fill: #0b5563; stroke: #073b45; stroke-width: 2.5; }
+      .terminator-text { fill: #ffffff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 20px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .shape { fill: #f1f5f6; stroke: #0b5563; stroke-width: 2.5; }
+      .decision { fill: #e6eff2; stroke: #0b5563; stroke-width: 2.5; }
+      .label { fill: #1d2a33; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 18px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+      .branch-yes { fill: #0b5563; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .branch-no { fill: #9a3412; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .connector { fill: none; stroke: #1d2a33; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
     </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d2a33" />
+    </marker>
   </defs>
 
-  <rect width="680" height="740" fill="#ffffff" />
+  
+  <rect class="bg" width="840" height="940" />
 
   
-  <rect x="230" y="24" width="140" height="48" rx="24" class="term" />
-  <text x="300" y="48" class="term-text">Start</text>
-
-  <line x1="300" y1="72" x2="300" y2="112" class="line" />
+  <rect class="terminator" x="220" y="40" width="200" height="60" rx="30" ry="30" />
+  <text class="terminator-text" x="320" y="70">Start</text>
 
   
-  <polygon points="210,112 420,112 390,168 180,168" class="shape" />
-  <text x="300" y="140" class="label">Input integer N</text>
-
-  <line x1="300" y1="168" x2="300" y2="212" class="line" />
+  <line class="connector" x1="320" y1="100" x2="320" y2="155" marker-end="url(#arrow)" />
 
   
-  <polygon points="300,212 410,268 300,324 190,268" class="decision" />
-  <text x="300" y="268" class="label">Is N == 0?</text>
+  <polygon class="shape" points="205,160 465,160 435,230 175,230" />
+  <text class="label" x="320" y="195">Input score</text>
 
   
-  <line x1="410" y1="268" x2="475" y2="268" class="line" />
-  <text x="440" y="258" class="branch">Yes</text>
-  <polygon points="485,240 650,240 630,296 465,296" class="shape" />
-  <text x="558" y="268" class="label">Output "Zero"</text>
-  <polyline points="558,296 558,680 375,680" class="line" />
+  <line class="connector" x1="320" y1="230" x2="320" y2="285" marker-end="url(#arrow)" />
 
   
-  <line x1="300" y1="324" x2="300" y2="372" class="line" />
-  <text x="282" y="348" class="branch">No</text>
-
-  <rect x="185" y="372" width="230" height="52" rx="4" class="shape" />
-  <text x="300" y="398" class="label">remainder = N mod 2</text>
-
-  <line x1="300" y1="424" x2="300" y2="466" class="line" />
+  <polygon class="decision" points="320,290 485,375 320,460 155,375" />
+  <text class="label" x="320" y="363">Is score &lt; 0</text>
+  <text class="label" x="320" y="389">or score &gt; 100?</text>
 
   
-  <polygon points="300,466 415,522 300,578 185,522" class="decision" />
-  <text x="300" y="522" class="label">remainder == 0?</text>
+  <text class="branch-yes" x="502" y="363">Yes</text>
+  <line class="connector" x1="485" y1="375" x2="555" y2="375" marker-end="url(#arrow)" />
 
   
-  <line x1="185" y1="522" x2="120" y2="522" class="line" />
-  <text x="155" y="512" class="branch">Yes</text>
-  <line x1="120" y1="522" x2="120" y2="576" class="line" />
-  <polygon points="45,576 215,576 195,632 25,632" class="shape" />
-  <text x="120" y="604" class="label">Output "Even"</text>
+  <polygon class="shape" points="580,340 815,340 790,410 555,410" />
+  <text class="label" x="685" y="375">Output "Invalid score"</text>
 
   
-  <line x1="415" y1="522" x2="465" y2="522" class="line" />
-  <text x="438" y="512" class="branch">No</text>
-  <line x1="465" y1="522" x2="465" y2="576" class="line" />
-  <polygon points="390,576 550,576 530,632 370,632" class="shape" />
-  <text x="460" y="604" class="label">Output "Odd"</text>
+  <polyline class="connector" points="685,410 685,870 428,870" marker-end="url(#arrow)" />
 
   
-  <polyline points="120,632 120,680 225,680" class="line" />
-  <polyline points="460,632 460,654 300,654 300,656" class="line" />
+  <text class="branch-no" x="334" y="485">No</text>
+  <line class="connector" x1="320" y1="460" x2="320" y2="520" marker-end="url(#arrow)" />
 
   
-  <rect x="230" y="656" width="140" height="48" rx="24" class="term" />
-  <text x="300" y="680" class="term-text">End</text>
+  <polygon class="decision" points="320,525 465,605 320,685 175,605" />
+  <text class="label" x="320" y="605">Is score &gt;= 75?</text>
+
+  
+  <text class="branch-yes" x="145" y="592">Yes</text>
+  <polyline class="connector" points="175,605 130,605 130,720" marker-end="url(#arrow)" />
+
+  
+  <polygon class="shape" points="45,725 240,725 215,795 20,795" />
+  <text class="label" x="130" y="760">Output "Passed"</text>
+
+  
+  <text class="branch-no" x="480" y="592">No</text>
+  <polyline class="connector" points="465,605 510,605 510,720" marker-end="url(#arrow)" />
+
+  
+  <polygon class="shape" points="425,725 620,725 595,795 400,795" />
+  <text class="label" x="510" y="760">Output "Failed"</text>
+
+  
+  <polyline class="connector" points="130,795 130,870 212,870" marker-end="url(#arrow)" />
+  <polyline class="connector" points="510,795 510,870 428,870" marker-end="url(#arrow)" />
+
+  
+  <rect class="terminator" x="220" y="840" width="200" height="60" rx="30" ry="30" />
+  <text class="terminator-text" x="320" y="870">End</text>
 </svg>
