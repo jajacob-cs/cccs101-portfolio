@@ -10,50 +10,68 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title">James Rafael Jacob</p>
+    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html" aria-current="page">Reflections</a></li>
+        <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
-<main id="main-content" tabindex="-1">
-    <h1>Course Reflections</h1>
+
+  <main id="main-content" tabindex="-1">
+    <h1>Reflections &amp; Digital Citizenship</h1>
     <p>
-      Building this web e-portfolio for <strong>CCCS 101</strong> turned abstract computing concepts into hands-on engineering habits—from planning program logic visually to debugging responsive layouts and maintaining a clean Git history.
+      Honest reflections on ethical responsibility and my technical growth throughout <strong>CCCS 101</strong>.
     </p>
 
-    <article class="reflection">
-      <h2>1. Designing Logic Before Writing Code</h2>
-      <p>
-        Redrawing algorithm flowcharts taught me to trace edge cases, loop termination conditions, and input validation on paper before touching an editor. Catching a missing decision branch in a diagram takes seconds, whereas debugging tangled logic later costs far more time.
-      </p>
-    </article>
+    <!-- D1 & D3: DIGITAL CITIZENSHIP (114 words) -->
+    <section id="digital-citizenship" aria-labelledby="dc-heading">
+      <h2 id="dc-heading">Digital Citizenship &amp; Ethical Web Design</h2>
+      <article class="reflection">
+        <h3>Privacy, Attribution, and Responsible AI Use</h3>
+        <p>
+          <strong>What?</strong> While building this e-portfolio and completing our ethics case study, I audited my pages for personal data exposure, proper source attribution, and appropriate boundaries when using AI tools as study tutors.
+        </p>
+        <p>
+          <strong>So What?</strong> Publishing a public website taught me that careless habits—like posting a student ID number, copying uncredited diagrams, or submitting code I cannot explain—harm both personal security and academic trust.
+        </p>
+        <p>
+          <strong>Now What?</strong> Going forward, I will scrub private identifiers before every public commit, cite external references with accurate links, and test that I can explain every line of code I write before submitting any project.
+        </p>
+      </article>
+    </section>
 
-    <article class="reflection">
-      <h2>2. Accessibility and Responsive Design at 320 px</h2>
-      <p>
-        Testing every page with keyboard-only navigation (<code>Tab</code> and <code>Enter</code> on the skip link) and shrinking the DevTools viewport down to <code>320 px</code> changed how I view web development. Semantic landmarks, high-contrast focus rings, and relative CSS units make a site genuinely usable for everyone rather than only looking good on a wide desktop monitor.
-      </p>
-    </article>
+    <!-- D2 & D3: GROWTH AS A COMPUTING STUDENT (116 words) -->
+    <section id="growth" aria-labelledby="growth-heading">
+      <h2 id="growth-heading">Growth as a Computing Student</h2>
+      <article class="reflection">
+        <h3>From Visual Flowcharts to Accessible, Responsive Code</h3>
+        <p>
+          <strong>What?</strong> At the start of CCCS 101, I struggled to break problems into clear decision branches and often fixed CSS layout issues by trial and error rather than structured debugging.
+        </p>
+        <p>
+          <strong>So What?</strong> Redrawing my grade-evaluation flowchart, testing pages at 320 px width, and using atomic Git commits showed me that disciplined planning and incremental verification prevent small mistakes from becoming major bugs.
+        </p>
+        <p>
+          <strong>Now What?</strong> In my upcoming programming courses, I will sketch flowcharts or pseudocode before opening an editor, run keyboard and narrow-screen checks on every interface, and write descriptive conventional commits after each completed task.
+        </p>
+      </article>
+    </section>
 
-    <article class="reflection">
-      <h2>3. Discipline Through Atomic Git Commits</h2>
-      <p>
-        Separating structural HTML changes, CSS design tokens, and content updates into small, Conventional Commits (<code>feat:</code>, <code>style:</code>, <code>content:</code>, <code>fix:</code>) made my progress transparent and reversible. Whenever a stylesheet token conflicted or a layout shifted, isolating the exact commit made troubleshooting straightforward.
-      </p>
-    </article>
-
-    <aside aria-labelledby="next-steps-heading">
-      <h2 id="next-steps-heading">Looking Ahead</h2>
-      <p>
-        Moving forward in my Computer Science coursework, I plan to apply these same habits—clear algorithmic planning, accessible front-end standards, and disciplined version control—to larger interactive web and software projects.
-      </p>
+    <!-- D4: FOUR SPECIFIC COMMITMENTS -->
+    <aside aria-labelledby="commitments-heading">
+      <h2 id="commitments-heading">My Digital Citizenship Commitments</h2>
+      <ul>
+        <li>Protect personal and peer privacy by never publishing home addresses, phone numbers, or student IDs online.</li>
+        <li>Credit all external datasets, frameworks, and reference sources accurately using proper citations and links.</li>
+        <li>Build inclusive interfaces by testing every web page with keyboard-only navigation and sufficient color contrast.</li>
+        <li>Maintain academic integrity by writing my own code and reflections and ensuring I can explain every line I submit.</li>
+      </ul>
     </aside>
   </main>
 
