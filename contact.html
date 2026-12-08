@@ -10,7 +10,7 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title">James Rafael Jacob</p>
+    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -18,7 +18,7 @@
         <li><a href="projects.html">Projects</a></li>
         <li><a href="domains.html">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -26,29 +26,41 @@
   <main id="main-content" tabindex="-1">
     <h1>Contact</h1>
     <p>
-      For course feedback, peer review, or collaboration inquiries, reach out via email or view my repositories on GitHub:
+      Use the form below or my direct academic links to share peer review notes or ask questions about my CCCS 101 coursework.
     </p>
-    <ul>
-      <li><strong>School Email:</strong> <a href="mailto:jajacob@my.cspc.edu.ph">jajacob@my.cspc.edu.ph</a></li>
-      <li><strong>GitHub:</strong> <a href="https://github.com/jajacob-cs">github.com/jajacob-cs</a></li>
-    </ul>
 
-    <h2>Send a Message</h2>
-    <form class="contact-form" action="#" method="post">
-      <div class="form-field">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" required>
-      </div>
-      <div class="form-field">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-      </div>
-      <div class="form-field">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-      </div>
-      <button type="submit">Send Message</button>
-    </form>
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Send a Message</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-field">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <aside aria-labelledby="direct-links-heading">
+      <h2 id="direct-links-heading">Direct Links</h2>
+      <ul>
+        <li>
+          <strong>School Email:</strong>
+          <a href="mailto:jajacob@my.cspc.edu.ph">Email James Rafael Jacob via CSPC Mail</a>
+        </li>
+        <li>
+          <strong>GitHub Profile:</strong>
+          <a href="https://github.com/jajacob-cs" target="_blank" rel="noopener noreferrer">View jajacob-cs on GitHub</a>
+        </li>
+      </ul>
+    </aside>
   </main>
 
   <footer class="site-footer">
