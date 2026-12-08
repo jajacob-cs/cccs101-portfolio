@@ -107,20 +107,18 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
     </section>
 
     <!-- SECTION 3: NETWORKING AND SECURITY -->
-    <section id="networking-security" aria-labelledby="net-heading">
-      <h2 id="net-heading">Networking &amp; Security</h2>
-      <div class="card-grid">
+    <div class="card-grid">
         <article class="card">
           <h3>Client-Server Request Lifecycle Model</h3>
           <p class="artifact-meta">Module 6 Diagram &bull; Web Networking &bull; DNS, HTTPS &amp; Static Hosting</p>
           <figure>
             <img
-              src="assets/images/flowchart-number-classifier.svg"
-              alt="Structured decision diagram illustrating sequential verification steps and branching outcomes"
-              width="680"
-              height="740"
+              src="assets/images/client-server-diagram.svg"
+              alt="Diagram showing a web browser sending a DNS lookup and HTTPS GET request to the GitHub Pages CDN and receiving encrypted HTML, CSS, and SVG assets"
+              width="800"
+              height="420"
             >
-            <figcaption>Decision-branching model used to trace request validation and response routing.</figcaption>
+            <figcaption>Client-server DNS resolution, TLS handshake, and static asset delivery flow on GitHub Pages.</figcaption>
           </figure>
           <p><strong>What I did:</strong> I traced how a browser resolves a GitHub Pages domain via DNS, establishes a TLS-encrypted HTTPS connection, and retrieves <code>index.html</code> alongside <code>css/style.css</code>.</p>
           <p><strong>What I learned:</strong> Relative paths such as <code>css/style.css</code> resolve against the current page's directory URL, which prevents broken assets when deploying under a repository subpath.</p>
@@ -130,13 +128,12 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           <h3>Privacy and Safe External Linking Audit</h3>
           <p class="artifact-meta">Security Checklist &bull; Web Hygiene &bull; Tabnabbing &amp; PII Protection</p>
           <figure>
-            <img
-              src="assets/images/client-server-diagram.svg"
-              alt="Diagram showing a web browser sending a DNS lookup and HTTPS GET request to GitHub Pages CDN and receiving encrypted HTML, CSS, and SVG assets"
-              width="800"
-              height="420"
-            >
-            <figcaption>Client-server HTTPS request and asset delivery lifecycle for GitHub Pages.</figcaption>
+            <ul>
+              <li><strong>PII check:</strong> Verified zero full street addresses, phone numbers, birthdays, or student IDs across all six HTML pages.</li>
+              <li><strong>External link safety:</strong> Added <code>rel="noopener noreferrer"</code> to every link using <code>target="_blank"</code>.</li>
+              <li><strong>Form hygiene:</strong> Confirmed explicit <code>&lt;label for="..."&gt;</code> pairings and <code>required</code> attributes on <code>contact.html</code>.</li>
+            </ul>
+            <figcaption>Summary of privacy and safe external-linking checks completed prior to publishing.</figcaption>
           </figure>
           <p><strong>What I did:</strong> I audited every HTML file for personally identifiable information (PII) and added <code>rel="noopener noreferrer"</code> to external links opening in new tabs.</p>
           <p><strong>What I learned:</strong> Omitting <code>rel="noopener"</code> on external links allows newly opened tabs to access <code>window.opener</code>, creating an avoidable reverse-tabnabbing risk.</p>
