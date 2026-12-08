@@ -1,22 +1,14 @@
-# CCCS 101 Web E-Portfolio — James Rafael Jacob
+# CCCS 101 E-Portfolio
 
-Personal academic and project portfolio built for **CCCS 101** using semantic HTML5, responsive CSS, and WCAG accessibility best practices.
+- **Student:** James Rafael Jacob
+- **Section:** CS 1A
+- **GitHub repository:** https://github.com/jajacob-cs/cccs101-portfolio
+- **Live site:** https://jajacob-cs.github.io/cccs101-portfolio/
 
-- **Repository:** https://github.com/jajacob-cs/cccs101-portfolio
-- **Live Site:** https://jajacob-cs.github.io/cccs101-portfolio/
-
-## Structure
-- `index.html` — Home overview and portfolio highlights
-- `about.html` — Biography, academic background, and technical interests
-- `projects.html` — Course projects and redrawn SVG algorithm flowcharts
-- `domains.html` — Computing domains explored in CCCS 101
-- `reflections.html` — Course reflections and engineering takeaways
-- `contact.html` — School email, GitHub profile link, and contact form
-- `css/style.css` — Design tokens, WCAG focus/skip-link styles, and responsive layouts
-- `assets/images/` — Original redrawn SVG flowcharts (`flowchart-grade-calculator.svg`, `flowchart-number-classifier.svg`)
-
-## Accessibility & Responsive Standards
-- Semantic HTML5 landmarks (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`)
-- Keyboard-accessible skip link (`#main-content`) and high-contrast `:focus-visible` outlines
-- Mobile-first responsive layout verified down to `320 px` width without horizontal overflow
-- `prefers-reduced-motion` support
+## Pages
+- `index.html`: Home page with featured learning areas
+- `about.html`: Profile, program details, skills, and goals
+- `projects.html`: Curated artifacts across computational thinking, systems/CLI, and networking/security
+- `domains.html`: Computing in two applied fields, IoT emerging technology table, local technology need, and sources
+- `reflections.html`: Digital citizenship and growth reflections with commitments
+- `contact.html`: Accessible contact form and direct links
