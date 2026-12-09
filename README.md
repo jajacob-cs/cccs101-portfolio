@@ -5,23 +5,34 @@
 **GitHub repository:** https://github.com/jajacob-cs/cccs101-portfolio
 **Live site:** https://jajacob-cs.github.io/cccs101-portfolio/
 
+![Short tour of the CCCS 101 e-portfolio homepage](assets/images/site-tour.gif)
+
 ## Pages
-- `index.html`: Home page with featured learning areas
-- `about.html`: Profile avatar, program details (`<dl>`), technical skills, and academic goals
-- `projects.html`: Curated artifacts across computational thinking (`#computational-thinking`), systems/CLI (`#systems-cli`), and networking/security (`#networking-security`)
-- `domains.html`: Applied computing in two non-computing fields, IoT emerging technology benefit-and-risk table, Iriga City flood advisory need, and cited sources
-- `reflections.html`: First-person *What? So What? Now What?* reflections on digital citizenship and course growth, plus four commitments
-- `contact.html`: Accessible contact form and direct academic links (`mailto:` and GitHub profile)
+- `index.html`: Front-door home page with status badge, "Start Here" routing links, feature cards, and portfolio proof list.
+- `about.html`: Square profile photo, program details (`<dl>`), technical skills, tools used, values, "How I Built This Site" process list, and contact callout.
+- `projects.html`: Curated artifacts across computational thinking (`#computational-thinking`), systems/CLI (`#systems-cli`), networking/security (`#networking-security`), and web development (`#web-development`).
+- `domains.html`: Applied computing in three non-computing fields (Disaster Risk, Agriculture, Public Health), IoT emerging technology table, Iriga City flood advisory need (with SDG alignment & workflow), and cited sources.
+- `reflections.html`: First-person *What? So What? Now What?* reflections on digital citizenship, growth, AI ethics, peer review summary, and future plans.
+- `contact.html`: Accessible contact form with autocomplete/placeholders, responsive contact cards, and direct academic links.
 
 ## Assets & Styling
-- `css/style.css`: Single external stylesheet with `:root` design tokens, skip link, `:focus-visible` outlines, `prefers-reduced-motion` support, and `320 px` mobile responsiveness
-- `assets/images/profile-avatar.svg`: Illustrated monogram avatar for `about.html`
-- `assets/images/flowchart-grade-calculator.svg`: Control-flow diagram for the grade evaluation algorithm
-- `assets/images/terminal-scaffolding.png`: Terminal verification screenshot of repository scaffolding and Git commits
-- `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram
+- `css/style.css`: Single external stylesheet featuring the "Terminal Yellow" dark theme, monospace font stack, CSS design tokens, responsive Flexbox/Grid layouts, inline SVG icon styling, custom text selection, smooth scrolling, and header/footer UI enhancements.
+- `assets/images/profile-photo.jpg`: Professional portrait photo for `about.html`.
+- `assets/images/flowchart-grade-calculator.svg`: Control-flow diagram for the grade evaluation algorithm.
+- `assets/images/terminal-scaffolding.png`: Terminal verification screenshot of repository scaffolding and Git commits.
+- `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram.
+- `assets/images/site-tour.gif`: Short looping tour of the live homepage.
 
-## Quality Assurance & Release (`v1.2`)
-- **HTML & CSS Validation:** All 6 HTML pages (`index.html`, `about.html`, `projects.html`, `domains.html`, `reflections.html`, `contact.html`) and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
-- **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content links, labeled form controls, and visible keyboard focus indicators).
-- **Responsive Design:** Tested across desktop (`1280 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
-- **Peer Review & Release Tag:** Incorporated peer review refinements (including terminal evidence on `projects.html` and plain-language IoT text on `domains.html`) and tagged the final release as `v1.2`.
+## Quality Assurance & Release (`v1.7`)
+- **HTML & CSS Validation:** All 6 HTML pages and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
+- **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content links, labeled form controls, visible keyboard focus indicators, and decorative icons hidden from screen readers).
+- **Responsive Design:** Tested across desktop (`1280 px`), tablet (`768 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
+- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v1.7`.
+
+## Changelog
+- **v1.2** — Initial release; peer review incorporated.
+- **v1.3** — Re-themed to a dark monospace "terminal yellow" palette with inline SVG icons.
+- **v1.4** — Added `web-development` artifacts, "How I Built This Site" section, and site-tour GIF.
+- **v1.5** — Expanded reflections (AI ethics, peer review), enhanced contact form, added About page values/learning goals.
+- **v1.6** — Upgraded site-wide header (terminal prompt icon, active tab styling, status badge) and footer (mini-sitemap, back-to-top link).
+- **v1.7** — Replaced placeholder avatar with a professional square portrait; added local impact data, public health domain, workflow steps, and SDG alignment to Domains page; added terminal cursor, smooth scrolling, and custom text selection to CSS.
