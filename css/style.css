@@ -1,41 +1,38 @@
 /* ==========================================================
    style.css - CCCS 101 E-Portfolio - James Rafael Jacob
-   THEME: "Terminal Yellow" — dark slate base + electric yellow accent
-   TYPE:  Coding / monospace identity
+   THEME: "Midnight Blue" — deep navy base + glowing blue accents
+   TYPE:  Fira Code (Coding identity)
    The ONE external stylesheet for all six pages.
    ========================================================== */
 
 /* 0. DESIGN TOKENS (E1, E2) */
 :root {
-  /* --- Yellow accent family --- */
-  --color-primary: #ffd60a;        /* electric yellow: links, buttons, active nav, card borders */
-  --color-primary-hover: #ffc300;  /* amber: hover states */
-  --color-primary-ink: #14181d;    /* dark ink used ON yellow surfaces for AA contrast */
+  /* --- Midnight Blue accent family --- */
+  --color-primary: #4db8ff;        /* Unified glowing blue */
+  --color-primary-hover: #80ceff;  /* Lighter blue for hover states */
+  --color-primary-ink: #0a1224;    /* Deep navy text for use ON light blue surfaces */
 
   /* --- Dark base / surfaces --- */
-  --color-bg: #0d1117;             /* near-black page background */
-  --color-surface: #161b22;        /* card / header / aside surface */
-  --color-surface-alt: #1f2630;    /* subtle raised surface (table heads) */
-  --color-border: #2d3742;         /* gray-blue hairline borders */
+  --color-bg: #0a1224;             /* Midnight blue background */
+  --color-surface: #121c33;        /* Slightly lighter midnight blue for cards */
+  --color-surface-alt: #1a2845;    /* Table heads / inline code background */
+  --color-border: #2a3d61;         /* Muted navy borders */
 
   /* --- Text --- */
-  --color-text: #e6edf3;           /* off-white body text (high contrast on dark) */
-  --color-muted: #9aa7b2;          /* secondary text, figcaption, footer */
+  --color-text: #e2e8f0;           /* Crisp off-white text */
+  --color-muted: #8b9bb4;          /* Muted blue-gray text */
 
   /* --- Focus ring / Warnings --- */
-  --color-focus: #ff7a1a;          /* vivid orange focus outline & warning accents */
+  --color-focus: #ff7a1a;          /* Kept orange for high contrast warnings/focus */
 
   /* --- Code blocks --- */
-  --color-code-bg: #05080c;        /* deepest panel for <pre> */
+  --color-code-bg: #060c17;        /* Deepest panel for <pre> */
   --color-code-text: #e8f1f4;
 
-  /* --- Type: coding identity --- */
-  --font-body: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
-               "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-  --font-display: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
-                  Consolas, monospace;
-  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
-               Consolas, monospace;
+  /* --- Type: Fira Code identity --- */
+  --font-body: "Fira Code", ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --font-display: "Fira Code", ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --font-mono: "Fira Code", ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
 
   /* --- Geometry --- */
   --radius: 6px;
@@ -56,8 +53,8 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 0.95rem;              /* slightly smaller than 16px default — mono reads wider */
-  line-height: 1.7;                /* extra leading for mono readability */
+  font-size: 0.95rem;
+  line-height: 1.7;
   color: var(--color-text);
   background: var(--color-bg);
   display: flex;
@@ -90,10 +87,23 @@ dd { margin: 0 0 0.75rem; color: var(--color-text); }
 
 strong { color: var(--color-text); font-weight: 700; }
 
-/* Custom Text Selection (Developer Glow) */
+/* Custom Text Selection */
 ::selection {
   background-color: var(--color-primary);
   color: var(--color-primary-ink);
+}
+
+/* Accessibility: Screen Reader Only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
 }
 
 /* 2. SKIP LINK AND FOCUS (E4) */
@@ -108,10 +118,13 @@ strong { color: var(--color-text); font-weight: 700; }
   text-decoration: none;
   border-radius: var(--radius);
   font-weight: 700;
+  transition: top 0.2s ease;
 }
 
 .skip-link:focus {
   top: 1rem;
+  outline: 3px solid var(--color-focus);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
 a:focus-visible,
@@ -130,16 +143,17 @@ main:focus {
 /* 3. HEADER AND NAVIGATION */
 .site-header {
   padding: 1rem 2rem;
-  background: linear-gradient(180deg, #1c222b 0%, #161b22 100%); /* Subtle gradient */
+  background: linear-gradient(180deg, #162342 0%, #121c33 100%);
   border-bottom: 2px solid var(--color-primary);
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   flex-wrap: wrap;
+  position: relative;
 }
 
 .site-title {
-  margin: 0 0 0.5rem;
+  margin: 0;
   font-size: 1.4rem;
   font-weight: 700;
   color: var(--color-text);
@@ -179,7 +193,6 @@ main:focus {
   display: flex;
   align-items: center;
   gap: 0.4rem;
-  padding-top: 0.3rem;
 }
 .status-dot {
   width: 8px;
@@ -189,38 +202,43 @@ main:focus {
   box-shadow: 0 0 8px #22c55e;
 }
 
+/* Icon-Only Navigation */
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
+  gap: 0.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 nav a {
-  display: inline-block;
-  padding: 0.25rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
   color: var(--color-text);
-  border-bottom: 2px solid transparent;
+  border-radius: var(--radius);
   text-decoration: none;
-  font-size: 0.9rem;
-  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+nav a .icon {
+  margin-right: 0;
+  width: 20px;
+  height: 20px;
 }
 
 nav a:hover {
   color: var(--color-primary);
-  border-bottom-color: var(--color-primary);
+  background-color: var(--color-surface-alt);
 }
 
+/* Active state for icon-only nav */
 nav a[aria-current="page"] {
-  font-weight: 700;
   color: var(--color-primary);
-  border-bottom-color: var(--color-primary);
   background-color: var(--color-surface-alt);
-  padding: 0.25rem 0.5rem;
-  border-radius: var(--radius) var(--radius) 0 0;
-  margin: -0.25rem -0.5rem 0 -0.5rem;
+  box-shadow: inset 0 -3px 0 var(--color-primary);
 }
 
 /* 4. PAGE LAYOUT */
@@ -267,11 +285,11 @@ main li {
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Enhanced Card Hover (Developer Glow) */
+/* Enhanced Card Hover */
 .card:hover {
   transform: translateY(-4px);
   border-color: var(--color-primary);
-  box-shadow: 0 4px 12px rgba(255, 214, 10, 0.1);
+  box-shadow: 0 4px 12px rgba(77, 184, 255, 0.15);
 }
 
 .card h3 {
@@ -403,7 +421,7 @@ button {
 
 button:hover {
   background: var(--color-primary-hover);
-  box-shadow: 0 0 12px rgba(255, 214, 10, 0.3);
+  box-shadow: 0 0 12px rgba(77, 184, 255, 0.4);
 }
 
 .contact-form {
@@ -437,7 +455,7 @@ button:hover {
 .form-field input:focus,
 .form-field textarea:focus {
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(255, 214, 10, 0.15);
+  box-shadow: 0 0 0 3px rgba(77, 184, 255, 0.2);
   outline: none;
 }
 
@@ -474,11 +492,11 @@ button:hover {
 
 .profile img {
   width: 10rem;
-  height: 10rem;               /* Forces a perfect square */
-  object-fit: cover;           /* Prevents stretching */
-  object-position: center top; /* Keeps your face in frame */
+  height: 10rem;
+  object-fit: cover;
+  object-position: center top;
   flex-shrink: 0;
-  border-radius: var(--radius); /* CHANGED: Makes it a rounded square instead of a circle */
+  border-radius: var(--radius);
   border: 3px solid var(--color-primary);
 }
 
@@ -491,6 +509,7 @@ button:hover {
   text-align: center;
   font-size: 0.85rem;
   color: var(--color-muted);
+  scroll-margin-top: 2rem; /* Supports the skip-to-footer link */
 }
 
 .footer-content {
@@ -513,11 +532,15 @@ button:hover {
 }
 
 .footer-links a {
+  display: inline-block;
   color: var(--color-text);
   text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
 }
+
 .footer-links a:hover {
   color: var(--color-primary);
+  transform: translateY(-2px); /* Lift effect */
   text-decoration: underline;
 }
 
@@ -581,7 +604,7 @@ dt .icon {
 .warning-box {
   margin-top: 1.5rem;
   padding: 1rem 1.25rem;
-  background: rgba(255, 122, 26, 0.1); /* Subtle orange background */
+  background: rgba(255, 122, 26, 0.1);
   border: 1px solid var(--color-focus);
   border-left: 4px solid var(--color-focus);
   border-radius: var(--radius);
@@ -597,11 +620,11 @@ dt .icon {
   .site-header {
     padding: 0.75rem 1rem;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 1rem;
   }
 
   .status-badge {
-    display: none; /* Hide on phones to save space */
+    display: none;
   }
 
   main {
@@ -614,7 +637,8 @@ dt .icon {
   }
 
   nav ul {
-    gap: 0.25rem 1rem;
+    gap: 0.5rem;
+    justify-content: center;
   }
 
   .site-footer {
@@ -627,7 +651,7 @@ dt .icon {
 
   .profile img {
     width: 12rem;
-    height: 12rem; /* Ensures it stays a square on mobile */
+    height: 12rem;
     max-width: 100%;
   }
 
@@ -640,21 +664,23 @@ dt .icon {
   }
 }
 
-/* 14. REDUCED MOTION (E5) - Must be last to override all animations */
+/* 14. REDUCED MOTION (E5) */
 @media (prefers-reduced-motion: reduce) {
   html {
-    scroll-behavior: auto; /* Disable smooth scroll */
+    scroll-behavior: auto;
   }
   .site-title a::after {
-    animation: none; /* Stop blinking cursor */
+    animation: none;
     opacity: 1;
   }
   nav a,
   .card,
   .card:hover,
+  .footer-links a,
+  .skip-link,
   button {
     transition: none;
     transform: none;
-    box-shadow: none; /* Disable hover glow */
+    box-shadow: none;
   }
 }
