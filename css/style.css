@@ -1,28 +1,52 @@
 /* ==========================================================
    style.css - CCCS 101 E-Portfolio - James Rafael Jacob
+   THEME: "Terminal Yellow" — dark slate base + electric yellow accent
+   TYPE:  Coding / monospace identity
    The ONE external stylesheet for all six pages.
    ========================================================== */
 
 /* 0. DESIGN TOKENS (E1, E2) */
 :root {
-  --color-primary: #0b5563;
-  --color-text: #1d2a33;
-  --color-muted: #4a5a64;
-  --color-bg: #ffffff;
-  --color-surface: #f1f5f6;
-  --color-border: #c3d0d5;
-  --color-focus: #9a3412;
-  --color-code-bg: #14222b;
+  /* --- Yellow accent family --- */
+  --color-primary: #ffd60a;        /* electric yellow: links, buttons, active nav, card borders */
+  --color-primary-hover: #ffc300;  /* amber: hover states */
+  --color-primary-ink: #14181d;    /* dark ink used ON yellow surfaces for AA contrast */
+
+  /* --- Dark base / surfaces --- */
+  --color-bg: #0d1117;             /* near-black page background */
+  --color-surface: #161b22;        /* card / header / aside surface */
+  --color-surface-alt: #1f2630;    /* subtle raised surface (table heads) */
+  --color-border: #2d3742;         /* gray-blue hairline borders */
+
+  /* --- Text --- */
+  --color-text: #e6edf3;           /* off-white body text (high contrast on dark) */
+  --color-muted: #9aa7b2;          /* secondary text, figcaption, footer */
+
+  /* --- Focus ring / Warnings --- */
+  --color-focus: #ff7a1a;          /* vivid orange focus outline & warning accents */
+
+  /* --- Code blocks --- */
+  --color-code-bg: #05080c;        /* deepest panel for <pre> */
   --color-code-text: #e8f1f4;
 
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  /* --- Type: coding identity --- */
+  --font-body: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
+               "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --font-display: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
+                  Consolas, monospace;
+  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", "Fira Code",
+               Consolas, monospace;
 
+  /* --- Geometry --- */
   --radius: 6px;
   --max-width: 60rem;
 }
 
-/* 1. BASE */
+/* 1. BASE & SCROLLING */
+html {
+  scroll-behavior: smooth;
+}
+
 *,
 *::before,
 *::after {
@@ -32,12 +56,15 @@
 body {
   margin: 0;
   font-family: var(--font-body);
-  line-height: 1.6;
+  font-size: 0.95rem;              /* slightly smaller than 16px default — mono reads wider */
+  line-height: 1.7;                /* extra leading for mono readability */
   color: var(--color-text);
   background: var(--color-bg);
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 img {
@@ -46,15 +73,28 @@ img {
   display: block;
 }
 
-h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
-h2 { font-size: 1.5rem; line-height: 1.3; margin: 2rem 0 0.75rem; }
-h3 { font-size: 1.2rem; line-height: 1.3; margin: 1.25rem 0 0.5rem; }
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; color: var(--color-text); }
+h2 { font-size: 1.5rem; line-height: 1.3; margin: 2rem 0 0.75rem; color: var(--color-primary); }
+h3 { font-size: 1.2rem; line-height: 1.3; margin: 1.25rem 0 0.5rem; color: var(--color-text); }
 
 a { color: var(--color-primary); }
-a:hover { text-decoration-thickness: 3px; }
+a:hover { color: var(--color-primary-hover); text-decoration-thickness: 3px; }
 
-dt { font-weight: 700; }
-dd { margin: 0 0 0.75rem; }
+dt { font-weight: 700; color: var(--color-text); }
+dd { margin: 0 0 0.75rem; color: var(--color-text); }
+
+strong { color: var(--color-text); font-weight: 700; }
+
+/* Custom Text Selection (Developer Glow) */
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-primary-ink);
+}
 
 /* 2. SKIP LINK AND FOCUS (E4) */
 .skip-link {
@@ -62,12 +102,12 @@ dd { margin: 0 0 0.75rem; }
   top: -100px;
   left: 1rem;
   padding: 0.5rem 1rem;
-  background: var(--color-text);
-  color: var(--color-bg);
+  background: var(--color-primary);
+  color: var(--color-primary-ink);
   z-index: 1000;
   text-decoration: none;
   border-radius: var(--radius);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .skip-link:focus {
@@ -90,20 +130,63 @@ main:focus {
 /* 3. HEADER AND NAVIGATION */
 .site-header {
   padding: 1rem 2rem;
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  background: linear-gradient(180deg, #1c222b 0%, #161b22 100%); /* Subtle gradient */
+  border-bottom: 2px solid var(--color-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
 }
 
 .site-title {
   margin: 0 0 0.5rem;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 700;
   color: var(--color-text);
+  letter-spacing: -0.02em;
 }
 
 .site-title a {
   color: inherit;
   text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-title a:hover {
+  color: var(--color-primary);
+}
+
+/* Terminal Cursor Effect */
+.site-title a::after {
+  content: "_";
+  color: var(--color-primary);
+  animation: blink 1s step-end infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Status Badge */
+.status-badge {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-top: 0.3rem;
+}
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #22c55e;
 }
 
 nav ul {
@@ -118,19 +201,26 @@ nav ul {
 nav a {
   display: inline-block;
   padding: 0.25rem 0;
+  color: var(--color-text);
   border-bottom: 2px solid transparent;
   text-decoration: none;
-  transition: border-color 0.2s ease;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
 }
 
 nav a:hover {
+  color: var(--color-primary);
   border-bottom-color: var(--color-primary);
 }
 
 nav a[aria-current="page"] {
   font-weight: 700;
-  color: var(--color-text);
+  color: var(--color-primary);
   border-bottom-color: var(--color-primary);
+  background-color: var(--color-surface-alt);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+  margin: -0.25rem -0.5rem 0 -0.5rem;
 }
 
 /* 4. PAGE LAYOUT */
@@ -153,6 +243,13 @@ main li {
   max-width: 70ch;
 }
 
+.hero-meta {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+
 /* 5. CARDS AND ARTIFACTS */
 .card-grid {
   display: grid;
@@ -165,21 +262,27 @@ main li {
   padding: 1rem 1.25rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
   border-radius: var(--radius);
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Enhanced Card Hover (Developer Glow) */
 .card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(255, 214, 10, 0.1);
 }
 
 .card h3 {
   margin-top: 0;
+  color: var(--color-primary);
 }
 
 .artifact-meta {
   margin: 0 0 0.75rem;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
   color: var(--color-muted);
 }
 
@@ -194,7 +297,7 @@ figure img {
 
 figcaption {
   margin-top: 0.5rem;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   color: var(--color-muted);
 }
 
@@ -204,9 +307,11 @@ pre {
   overflow-x: auto;
   background: var(--color-code-bg);
   color: var(--color-code-text);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius);
-  font-size: 0.875rem;
-  line-height: 1.5;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.6;
 }
 
 code {
@@ -215,8 +320,10 @@ code {
 
 :not(pre) > code {
   padding: 0.1em 0.35em;
-  background: var(--color-surface);
+  background: var(--color-surface-alt);
+  color: var(--color-primary);
   border-radius: 3px;
+  font-size: 0.9em;
 }
 
 /* 6. TABLES */
@@ -236,6 +343,7 @@ table {
 caption {
   padding: 0.5rem 0;
   font-weight: 700;
+  color: var(--color-primary);
   text-align: left;
 }
 
@@ -243,13 +351,15 @@ th,
 td {
   padding: 0.6rem 0.75rem;
   border: 1px solid var(--color-border);
+  color: var(--color-text);
   text-align: left;
   vertical-align: top;
 }
 
 thead th,
 tbody th {
-  background: var(--color-surface);
+  background: var(--color-surface-alt);
+  color: var(--color-primary);
 }
 
 /* 7. REFLECTIONS AND ASIDES */
@@ -261,6 +371,7 @@ tbody th {
 
 .reflection h3 {
   margin: 1rem 0 0.25rem;
+  color: var(--color-primary);
 }
 
 aside {
@@ -274,43 +385,25 @@ aside {
 aside h2 {
   margin-top: 0;
   font-size: 1.25rem;
+  color: var(--color-primary);
 }
 
+/* 8. BUTTONS & FORMS */
 button {
   padding: 0.6rem 1.2rem;
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--color-primary-ink);
   border: 0;
   border-radius: var(--radius);
   font: inherit;
+  font-weight: 700;
   cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* 8. FOOTER */
-.site-footer {
-  margin-top: 3rem;
-  padding: 1rem 2rem;
-  border-top: 1px solid var(--color-border);
-  font-size: 0.875rem;
-  text-align: center;
-  color: var(--color-muted);
-}
-
-/* 9. ABOUT AND CONTACT (E8) */
-.profile {
-  display: flex;
-  gap: 1.5rem;
-  align-items: flex-start;
-  padding: 1.25rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-}
-
-.profile img {
-  width: 10rem;
-  flex-shrink: 0;
-  border-radius: var(--radius);
+button:hover {
+  background: var(--color-primary-hover);
+  box-shadow: 0 0 12px rgba(255, 214, 10, 0.3);
 }
 
 .contact-form {
@@ -325,6 +418,7 @@ button {
   display: block;
   margin-bottom: 0.35rem;
   font-weight: 600;
+  color: var(--color-text);
 }
 
 .form-field input,
@@ -336,12 +430,178 @@ button {
   font: inherit;
   color: var(--color-text);
   background: var(--color-bg);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* 10. PHONE LAYOUT (E6) */
+/* Refined Input Focus & Validation */
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(255, 214, 10, 0.15);
+  outline: none;
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+.form-field input:invalid:not(:placeholder-shown),
+.form-field textarea:invalid:not(:placeholder-shown) {
+  border-color: var(--color-focus);
+  outline: 1px solid var(--color-focus);
+  outline-offset: 0;
+}
+
+/* 9. ABOUT PROFILE */
+.profile {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius);
+}
+
+.profile img {
+  width: 10rem;
+  height: 10rem;               /* Forces a perfect square */
+  object-fit: cover;           /* Prevents stretching */
+  object-position: center top; /* Keeps your face in frame */
+  flex-shrink: 0;
+  border-radius: var(--radius); /* CHANGED: Makes it a rounded square instead of a circle */
+  border: 3px solid var(--color-primary);
+}
+
+/* 10. FOOTER */
+.site-footer {
+  margin-top: 3rem;
+  padding: 2rem 1rem;
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.footer-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-links a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+.footer-links a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.footer-meta {
+  font-size: 0.75rem;
+  margin: 0;
+  opacity: 0.7;
+}
+
+.back-to-top {
+  margin: 1.5rem 0 0;
+}
+
+.back-to-top a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+.back-to-top a:hover {
+  text-decoration: underline;
+}
+
+/* 11. INLINE ICONS */
+.icon {
+  display: inline-block;
+  vertical-align: -0.15em;
+  margin-right: 0.4rem;
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+h1 .icon,
+h2 .icon,
+h3 .icon {
+  color: var(--color-primary);
+}
+
+a .icon,
+button .icon {
+  color: inherit;
+}
+
+button .icon {
+  vertical-align: -0.2em;
+}
+
+dt .icon {
+  margin-right: 0.5rem;
+  color: var(--color-primary);
+}
+
+.form-field label .icon {
+  margin-right: 0.4rem;
+  color: var(--color-primary);
+}
+
+/* 12. WARNING BOX (Domains Page) */
+.warning-box {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 122, 26, 0.1); /* Subtle orange background */
+  border: 1px solid var(--color-focus);
+  border-left: 4px solid var(--color-focus);
+  border-radius: var(--radius);
+}
+
+.warning-box h3 {
+  margin-top: 0;
+  color: var(--color-focus);
+}
+
+/* 13. PHONE LAYOUT (E6) */
 @media (max-width: 40rem) {
   .site-header {
     padding: 0.75rem 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .status-badge {
+    display: none; /* Hide on phones to save space */
   }
 
   main {
@@ -350,7 +610,7 @@ button {
   }
 
   h1 {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
   }
 
   nav ul {
@@ -366,21 +626,35 @@ button {
   }
 
   .profile img {
-    width: 100%;
-    max-width: 12rem;
+    width: 12rem;
+    height: 12rem; /* Ensures it stays a square on mobile */
+    max-width: 100%;
   }
 
   .contact-form button {
     width: 100%;
   }
+
+  .icon {
+    margin-right: 0.3rem;
+  }
 }
 
-/* 11. REDUCED MOTION (E5) */
+/* 14. REDUCED MOTION (E5) - Must be last to override all animations */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto; /* Disable smooth scroll */
+  }
+  .site-title a::after {
+    animation: none; /* Stop blinking cursor */
+    opacity: 1;
+  }
   nav a,
   .card,
-  .card:hover {
+  .card:hover,
+  button {
     transition: none;
     transform: none;
+    box-shadow: none; /* Disable hover glow */
   }
 }

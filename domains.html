@@ -10,7 +10,15 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <p class="site-title"><a href="index.html">James Rafael Jacob</a></p>
+    <p class="site-title">
+      <a href="index.html">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <polyline points="4 17 10 11 4 5"></polyline>
+          <line x1="12" y1="19" x2="20" y2="19"></line>
+        </svg>
+        James Rafael Jacob
+      </a>
+    </p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -21,6 +29,9 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+    <p class="status-badge" aria-label="Status: Available for peer review">
+      <span class="status-dot"></span> Open to review
+    </p>
   </header>
 
   <main id="main-content" tabindex="-1">
@@ -29,12 +40,48 @@
       Computing extends far beyond software companies—it supports public health, disaster preparedness, agriculture, and local civic services across Camarines Sur.
     </p>
 
+    <!-- NEW #1: IMPACT STRIP -->
+    <section aria-labelledby="impact-heading">
+      <h2 id="impact-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        Why This Matters Locally
+      </h2>
+      <ul>
+        <li><strong>Typhoon Belt:</strong> Bicol experiences an average of 4–6 major storms annually, making early warning systems critical.</li>
+        <li><strong>Agricultural Hub:</strong> Camarines Sur is a top rice producer, requiring precise weather data to protect crops.</li>
+        <li><strong>Digital Divide:</strong> Many rural barangays still lack reliable internet, so lightweight, mobile-first solutions are essential.</li>
+      </ul>
+    </section>
+
     <!-- C1: APPLIED FIELDS -->
     <section id="applied-fields" aria-labelledby="fields-heading">
-      <h2 id="fields-heading">Applied Fields Outside Computing</h2>
+      <h2 id="fields-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M3 21h18"></path>
+          <path d="M5 21V7l8-4v18"></path>
+          <path d="M19 21V11l-6-4"></path>
+          <path d="M9 9v.01"></path>
+          <path d="M9 12v.01"></path>
+          <path d="M9 15v.01"></path>
+          <path d="M9 18v.01"></path>
+        </svg>
+        Applied Fields Outside Computing
+      </h2>
       <div class="card-grid">
         <article class="card">
-          <h3>Disaster Risk Reduction &amp; Early Warning</h3>
+          <h3>
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 2v6"></path>
+              <path d="M4.93 10.93l4.24 4.24"></path>
+              <path d="M2 18h6"></path>
+              <path d="M22 18h-6"></path>
+              <path d="M19.07 10.93l-4.24 4.24"></path>
+              <path d="M12 22v-6"></path>
+            </svg>
+            Disaster Risk Reduction &amp; Early Warning
+          </h3>
           <p>
             <strong>What computing does:</strong> Automated weather stations, geographic information systems (GIS), and SMS broadcast platforms collect rainfall and river-level telemetry to model flood risks and send real-time alerts.
           </p>
@@ -44,7 +91,16 @@
         </article>
 
         <article class="card">
-          <h3>Precision Agriculture &amp; Supply Logistics</h3>
+          <h3>
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 2v8"></path>
+              <path d="M5 12a7 7 0 0 0 14 0"></path>
+              <path d="M3 22h18"></path>
+              <path d="M7 12v2"></path>
+              <path d="M17 12v2"></path>
+            </svg>
+            Precision Agriculture &amp; Supply Logistics
+          </h3>
           <p>
             <strong>What computing does:</strong> Soil-moisture sensors, mobile market-price trackers, and digital inventory databases help farmers schedule irrigation, reduce fertilizer waste, and connect directly with regional buyers.
           </p>
@@ -52,34 +108,97 @@
             <strong>Why it matters here:</strong> Rice and vegetable farming sustain many households in Camarines Sur, and data-driven crop planning protects yields against unpredictable weather shifts.
           </p>
         </article>
+
+        <!-- NEW #2: PUBLIC HEALTH CARD -->
+        <article class="card">
+          <h3>
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 2v20"></path>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            Public Health &amp; Telemedicine
+          </h3>
+          <p>
+            <strong>What computing does:</strong> Mobile health (mHealth) platforms, electronic medical records (EMRs), and teleconsultation apps connect rural patients with specialists in Manila without requiring travel.
+          </p>
+          <p>
+            <strong>Why it matters here:</strong> Patients in remote barangays often face hours of travel to reach the nearest hospital, so telemedicine can mean the difference between early diagnosis and delayed care.
+          </p>
+        </article>
       </div>
     </section>
 
     <!-- C2 & C3: EMERGING TECHNOLOGY -->
     <section id="emerging-tech" aria-labelledby="emerging-heading">
-      <h2 id="emerging-heading">Emerging Technology: Internet of Things (IoT) Environmental Sensors</h2>
+      <h2 id="emerging-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+          <rect x="9" y="9" width="6" height="6"></rect>
+          <path d="M9 1v3"></path>
+          <path d="M15 1v3"></path>
+          <path d="M9 20v3"></path>
+          <path d="M15 20v3"></path>
+          <path d="M20 9h3"></path>
+          <path d="M20 14h3"></path>
+          <path d="M1 9h3"></path>
+          <path d="M1 14h3"></path>
+        </svg>
+        Emerging Technology: Internet of Things (IoT) Environmental Sensors
+      </h2>
       <p>
         The Internet of Things (IoT) connects small physical sensors to the internet so they can measure real-world conditions and share updates automatically. In environmental monitoring, low-power IoT devices track water levels, rainfall volume, and soil moisture every few minutes without manual readings. That live data is sent to municipal dashboards where local responders can spot flood risks early. While IoT networks speed up emergency warnings, they also depend on reliable cellular power and strong security controls so sensor readings cannot be interrupted or faked.
       </p>
-      
+
       <div class="table-scroll" tabindex="0" role="region" aria-labelledby="iot-table-caption">
         <table>
           <caption id="iot-table-caption">Benefits and risks of IoT environmental monitoring in local communities</caption>
           <thead>
             <tr>
-              <th scope="col">Dimension</th>
-              <th scope="col">Benefit</th>
-              <th scope="col">Risk</th>
+              <th scope="col">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M4 6h16"></path>
+                  <path d="M4 12h16"></path>
+                  <path d="M4 18h16"></path>
+                </svg>
+                Dimension
+              </th>
+              <th scope="col">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                Benefit
+              </th>
+              <th scope="col">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                Risk
+              </th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Public Safety</th>
+              <th scope="row">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                Public Safety
+              </th>
               <td>Continuous water-level alerts warn flood-prone barangays minutes after heavy upstream rainfall.</td>
               <td>Cellular or power outages during severe storms can interrupt sensor transmissions when alerts are needed most.</td>
             </tr>
             <tr>
-              <th scope="row">Data Integrity &amp; Cost</th>
+              <th scope="row">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+                Data Integrity &amp; Cost
+              </th>
               <td>Low-cost microcontrollers automate measurements that previously required manual field visits.</td>
               <td>Unencrypted sensor nodes or weak default passwords expose municipal dashboards to false data injection.</td>
             </tr>
@@ -90,47 +209,168 @@
 
     <!-- C4: LOCAL TECHNOLOGY NEED -->
     <section id="local-needs" aria-labelledby="local-heading">
-      <h2 id="local-heading">Local Technology Need: Barangay Flood &amp; Evacuation Advisory Portal</h2>
-      <h3>The need</h3>
+      <h2 id="local-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        Local Technology Need: Barangay Flood &amp; Evacuation Advisory Portal
+      </h2>
+      <h3>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        The need
+      </h3>
       <p>
         During severe weather events in Iriga City, residents often rely on scattered social media posts to check which barangay roads are passable and which evacuation centers still have available space.
       </p>
-      <h3>Who is affected</h3>
+      <h3>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        Who is affected
+      </h3>
       <p>
         Commuters, students, families living near low-lying riverbanks, and barangay emergency volunteers are directly affected when shelter capacity and road-closure updates are delayed or fragmented.
       </p>
-      <h3>A computing solution</h3>
+      <h3>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+        A computing solution
+      </h3>
       <p>
         A lightweight, mobile-first web portal backed by a simple database would allow authorized barangay coordinators to update road passability and evacuation center occupancy in real time, designed to load quickly even on slow mobile data connections.
       </p>
-      <h3>A risk to manage</h3>
-      <p>
-        Unauthorized edits or outdated status entries could misdirect residents toward full shelters or flooded routes, so the system must enforce role-based authentication and display clear timestamps on every update.
-      </p>
+
+      <!-- NEW #5: WORKFLOW LIST -->
+      <h3>
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+        How it would work
+      </h3>
+      <ol>
+        <li><strong>Step 1:</strong> A barangay coordinator logs in on a mobile phone.</li>
+        <li><strong>Step 2:</strong> They tap "Update Road Status" and mark a route as passable or flooded.</li>
+        <li><strong>Step 3:</strong> The database updates instantly, time-stamping the change.</li>
+        <li><strong>Step 4:</strong> A resident opens the portal, sees the status, and plans a safe evacuation route.</li>
+      </ol>
+
+      <!-- NEW #3: WARNING BOX -->
+      <div class="warning-box">
+        <h3>
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+          A risk to manage
+        </h3>
+        <p>
+          Unauthorized edits or outdated status entries could misdirect residents toward full shelters or flooded routes, so the system must enforce role-based authentication and display clear timestamps on every update.
+        </p>
+      </div>
     </section>
+
+    <!-- NEW #4: SDG ALIGNMENT -->
+    <p class="artifact-meta" style="max-width: 100%; margin-bottom: 2rem;">
+      <strong>UN SDG Alignment:</strong> This local solution supports <strong>SDG 11 (Sustainable Cities and Communities)</strong> and <strong>SDG 13 (Climate Action)</strong>.
+    </p>
+
+    <!-- NEW #6: LOCAL DATA ASIDE -->
+    <aside aria-labelledby="data-heading">
+      <h2 id="data-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"></path>
+        </svg>
+        Iriga City By the Numbers
+      </h2>
+      <ul>
+        <li><strong>Population:</strong> ~120,000 (2020 census)</li>
+        <li><strong>Barangays:</strong> 36</li>
+        <li><strong>Known Hazard:</strong> Severe flooding along the Buhi-Barit River during monsoon season.</li>
+        <li><strong>Internet Access:</strong> Still limited in several upland barangays.</li>
+      </ul>
+    </aside>
 
     <!-- C5: SOURCES -->
     <aside aria-labelledby="sources-heading">
-      <h2 id="sources-heading">Sources &amp; References</h2>
+      <h2 id="sources-heading">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        Sources &amp; References
+      </h2>
       <ul>
         <li>
           <cite>Project NOAH (Nationwide Operational Assessment of Hazards)</cite> &mdash;
-          <a href="https://noah.up.edu.ph/" target="_blank" rel="noopener noreferrer">UP Resilience Institute Hazard Maps</a>
+          <a href="https://noah.up.edu.ph/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            UP Resilience Institute Hazard Maps
+          </a>
         </li>
         <li>
           <cite>PAGASA Flood Forecasting and Warning System</cite> &mdash;
-          <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Official Portal</a>
+          <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            DOST-PAGASA Official Portal
+          </a>
         </li>
         <li>
           <cite>IoT Security Foundation Best Practice Guidelines</cite> &mdash;
-          <a href="https://www.iotsecurityfoundation.org/" target="_blank" rel="noopener noreferrer">IoT Security Foundation</a>
+          <a href="https://www.iotsecurityfoundation.org/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            IoT Security Foundation
+          </a>
         </li>
       </ul>
     </aside>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 James Rafael Jacob &mdash; CCCS 101 Web E-Portfolio</p>
+    <div class="footer-content">
+      <p>&copy; 2026 James Rafael Jacob &mdash; CCCS 101 Web E-Portfolio</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-meta">
+        Built with semantic HTML5 &bull; Validated by W3C &bull; Hosted on GitHub Pages
+      </p>
+    </div>
+    <p class="back-to-top">
+      <a href="#main-content">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+        Back to top
+      </a>
+    </p>
   </footer>
 </body>
 </html>
