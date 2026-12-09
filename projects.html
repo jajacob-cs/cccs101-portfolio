@@ -26,7 +26,7 @@
   <main id="main-content" tabindex="-1">
     <h1>Curated Course Artifacts</h1>
     <p>
-      This gallery curates six artifacts from <strong>CCCS 101</strong> across computational thinking, computer systems, and networking and security.
+      This gallery curates seven artifacts from <strong>CCCS 101</strong> across computational thinking, computer systems, and networking and security.
     </p>
 
     <!-- SECTION 1: COMPUTATIONAL THINKING -->
@@ -95,6 +95,15 @@ END ALGORITHM</code></pre>
         <article class="card">
           <h3>Repository Scaffolding via Terminal</h3>
           <p class="artifact-meta">Lab Activity 5 &bull; Shell Commands &bull; Directory &amp; File Management</p>
+          <figure>
+            <img
+              src="assets/images/terminal-scaffolding.png"
+              alt="Terminal window inside cccs101-portfolio showing directory listing, git status on main branch, and recent conventional commits"
+              width="900"
+              height="520"
+            >
+            <figcaption>Command-line verification of project folders, clean working tree, and conventional commit history.</figcaption>
+          </figure>
           <pre><code>mkdir -p assets/images css
 cp components_demo.html index.html
 git status
@@ -124,6 +133,21 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </figure>
           <p><strong>What I did:</strong> I traced how a browser resolves a GitHub Pages domain via DNS, establishes a TLS-encrypted HTTPS connection, and retrieves <code>index.html</code> alongside <code>css/style.css</code>.</p>
           <p><strong>What I learned:</strong> Relative paths such as <code>css/style.css</code> resolve against the current page's directory URL, which prevents broken assets when deploying under a repository subpath.</p>
+        </article>
+
+        <article class="card">
+          <h3>HTTPS and Secure Connection Verification</h3>
+          <p class="artifact-meta">Module 7 Exercise &bull; Web Security &bull; TLS &amp; Browser DevTools</p>
+          <figure>
+            <ul>
+              <li><strong>Browser Check:</strong> Verified the padlock icon is present and the URL uses the <code>https://</code> scheme.</li>
+              <li><strong>Certificate:</strong> Inspected the TLS certificate issued to GitHub Pages to confirm the connection is encrypted.</li>
+              <li><strong>Network Tab:</strong> Used browser DevTools to verify that all assets (CSS, images) load securely over HTTPS without mixed-content warnings.</li>
+            </ul>
+            <figcaption>Verification steps for confirming secure HTTPS delivery on the live site.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I inspected the live GitHub Pages site to ensure that the browser established a secure TLS connection and that no insecure HTTP assets were being requested.</p>
+          <p><strong>What I learned:</strong> Serving a site over HTTPS is not just about the server URL; all internal assets like <code>css/style.css</code> and images must also use relative or secure paths to avoid mixed-content warnings that break the padlock icon.</p>
         </article>
 
         <article class="card">
