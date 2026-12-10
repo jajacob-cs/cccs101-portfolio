@@ -13,7 +13,7 @@
 ## Pages
 - `index.html`: Front-door home page with status badge, "Start Here" routing links, feature cards, and portfolio proof list.
 - `about.html`: Square profile photo, program details (`<dl>`), technical skills, tools used, values, "How I Built This Site" process list, and contact callout.
-- `projects.html`: Curated artifacts across computational thinking (`#computational-thinking`), systems/CLI (`#systems-cli`), networking/security (`#networking-security`), and web development (`#web-development`).
+- `projects.html`: Curated artifacts across computational thinking (`#computational-thinking`), systems/CLI (`#systems-cli`), networking/security (`#networking-security`), and web development (`#web-development`). Also features a Tech Stack summary badge and a live-site deployment card.
 - `domains.html`: Applied computing in three non-computing fields (Disaster Risk, Agriculture, Public Health), IoT emerging technology table, Iriga City flood advisory need (with SDG alignment & workflow), and cited sources.
 - `reflections.html`: First-person *What? So What? Now What?* reflections on digital citizenship, growth, AI ethics, peer review summary, and future plans.
 - `contact.html`: Accessible contact form with autocomplete/placeholders, responsive contact cards, and direct academic links.
@@ -26,11 +26,11 @@
 - `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram.
 - `assets/images/site-tour.gif`: Short looping tour of the live homepage.
 
-## Quality Assurance & Release (`v1.8`)
+## Quality Assurance & Release (`v1.9`)
 - **HTML & CSS Validation:** All 6 HTML pages and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
 - **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content and skip-to-footer links, labeled form controls, visible keyboard focus indicators, and screen-reader-only text for icon-only navigation).
 - **Responsive Design:** Tested across desktop (`1280 px`), tablet (`768 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
-- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v1.8`.
+- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v1.9`.
 
 ## Changelog
 - **v1.2** — Initial release; peer review incorporated.
@@ -40,3 +40,4 @@
 - **v1.6** — Upgraded header with terminal icon, active tab styling, and status badge.
 - **v1.7** — Final theme shift to "Midnight Blue" with Fira Code; converted navigation to icon-only with `sr-only` text; added skip-to-footer links and unified page colors.
 - **v1.8** — Applied justified text alignment for symmetrical paragraph layout; added `hyphens: auto` to prevent awkward spacing gaps.
+- **v1.9** — Added a Tech Stack summary badge and a Live Site Deployment card to `projects.html`; left-aligned headings while keeping paragraphs justified.
