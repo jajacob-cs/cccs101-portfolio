@@ -70,11 +70,9 @@ img {
   display: block;
 }
 
-/* Headings are explicitly left-aligned */
 h1, h2, h3 {
   font-family: var(--font-display);
   letter-spacing: -0.01em;
-  text-align: left;
 }
 
 h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; color: var(--color-text); }
@@ -85,7 +83,7 @@ a { color: var(--color-primary); }
 a:hover { color: var(--color-primary-hover); text-decoration-thickness: 3px; }
 
 dt { font-weight: 700; color: var(--color-text); }
-dd { margin: 0 0 0.75rem; color: var(--color-text); text-align: left; }
+dd { margin: 0 0 0.75rem; color: var(--color-text); }
 
 strong { color: var(--color-text); font-weight: 700; }
 
@@ -678,12 +676,14 @@ dt .icon {
 /* 14. REDUCED MOTION (E5) */
 @media (prefers-reduced-motion: reduce) {
   html {
-    scroll-behavior: auto;
+    scroll-behavior: auto; /* Disable smooth scroll */
   }
+  
   .site-title a::after {
-    animation: none;
+    animation: none; /* Stop blinking cursor */
     opacity: 1;
   }
+  
   nav a,
   .card,
   .card:hover,
