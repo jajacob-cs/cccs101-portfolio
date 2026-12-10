@@ -64,13 +64,28 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* 15. CUSTOM SCROLLBAR */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border); 
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary); 
+}
+
 img {
   max-width: 100%;
   height: auto;
   display: block;
 }
 
-/* THIS IS THE FIX: Forces all headings to align left */
+/* Titles are left-aligned */
 h1, h2, h3 {
   font-family: var(--font-display);
   letter-spacing: -0.01em;
@@ -147,6 +162,7 @@ main:focus {
   padding: 1rem 2rem;
   background: linear-gradient(180deg, #162342 0%, #121c33 100%);
   border-bottom: 2px solid var(--color-primary);
+  box-shadow: 0 4px 12px rgba(77, 184, 255, 0.1); /* Glow effect */
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -354,6 +370,22 @@ code {
   font-size: 0.9em;
 }
 
+/* 16. TECH STACK BADGES */
+.card ul li code {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.card ul li code::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: #22c55e; /* Green dot */
+  border-radius: 50%;
+  box-shadow: 0 0 6px #22c55e;
+}
+
 /* 6. TABLES */
 .table-scroll {
   overflow-x: auto;
@@ -458,7 +490,7 @@ button:hover {
   font: inherit;
   color: var(--color-text);
   background: var(--color-bg);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
   text-align: left; /* Keeps form inputs left-aligned */
 }
 
@@ -515,7 +547,8 @@ button:hover {
 .site-footer {
   margin-top: 3rem;
   padding: 2rem 1rem;
-  border-top: 1px solid var(--color-border);
+  border-top: 2px solid var(--color-primary); /* Glow effect */
+  box-shadow: 0 -4px 12px rgba(77, 184, 255, 0.05); /* Glow effect */
   background-color: var(--color-surface);
   text-align: center;
   font-size: 0.85rem;
