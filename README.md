@@ -19,18 +19,18 @@
 - `contact.html`: Accessible contact form with autocomplete/placeholders, responsive contact cards, and direct academic links.
 
 ## Assets & Styling
-- `css/style.css`: Single external stylesheet featuring the "Midnight Blue" dark theme, Fira Code monospace font stack, CSS design tokens, justified text alignment, responsive Flexbox/Grid layouts, inline SVG icon styling, custom text selection, smooth scrolling, and header/footer UI enhancements.
+- `css/style.css`: Single external stylesheet featuring the "Midnight Blue" dark theme, Fira Code monospace font stack, CSS design tokens, justified paragraph text with left-aligned headings, responsive Flexbox/Grid layouts, inline SVG icon styling, custom text selection, smooth scrolling, and header/footer UI enhancements.
 - `assets/images/profile-photo.jpg`: Professional portrait photo for `about.html`.
 - `assets/images/flowchart-grade-calculator.svg`: Control-flow diagram for the grade evaluation algorithm.
 - `assets/images/terminal-scaffolding.png`: Terminal verification screenshot of repository scaffolding and Git commits.
 - `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram.
 - `assets/images/site-tour.gif`: Short looping tour of the live homepage.
 
-## Quality Assurance & Release (`v1.9`)
+## Quality Assurance & Release (`v2.0`)
 - **HTML & CSS Validation:** All 6 HTML pages and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
 - **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content and skip-to-footer links, labeled form controls, visible keyboard focus indicators, and screen-reader-only text for icon-only navigation).
 - **Responsive Design:** Tested across desktop (`1280 px`), tablet (`768 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
-- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v1.9`.
+- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v2.0`.
 
 ## Changelog
 - **v1.2** — Initial release; peer review incorporated.
@@ -40,4 +40,5 @@
 - **v1.6** — Upgraded header with terminal icon, active tab styling, and status badge.
 - **v1.7** — Final theme shift to "Midnight Blue" with Fira Code; converted navigation to icon-only with `sr-only` text; added skip-to-footer links and unified page colors.
 - **v1.8** — Applied justified text alignment for symmetrical paragraph layout; added `hyphens: auto` to prevent awkward spacing gaps.
-- **v1.9** — Added a Tech Stack summary badge and a Live Site Deployment card to `projects.html`; left-aligned headings while keeping paragraphs justified.
+- **v1.9** — Added a Tech Stack summary badge and a Live Site Deployment card to `projects.html`.
+- **v2.0** — Final release: forced all page headings (`h1`, `h2`, `h3`) to left-align while maintaining justified body text; project fully submitted.
