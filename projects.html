@@ -94,6 +94,28 @@
       This gallery curates nine artifacts from <strong>CCCS 101</strong> across computational thinking, computer systems, networking and security, and my own web development work.
     </p>
 
+    <!-- TECH STACK BADGES -->
+    <div class="card" style="margin-bottom: 2rem; background: var(--color-surface-alt);">
+      <h3 style="margin-top: 0; font-size: 1rem;">
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+        </svg>
+        Technologies Used in this Portfolio
+      </h3>
+      <ul style="display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; padding: 0; margin: 0; text-align: left;">
+        <li><code>HTML5</code></li>
+        <li><code>CSS3</code></li>
+        <li><code>Flexbox</code></li>
+        <li><code>CSS Grid</code></li>
+        <li><code>Design Tokens</code></li>
+        <li><code>Fira Code</code></li>
+        <li><code>Git</code></li>
+        <li><code>GitHub Pages</code></li>
+        <li><code>W3C Validation</code></li>
+        <li><code>Lighthouse</code></li>
+      </ul>
+    </div>
+
     <!-- SECTION 1: COMPUTATIONAL THINKING -->
     <section id="computational-thinking" aria-labelledby="ct-heading">
       <h2 id="ct-heading">
@@ -183,7 +205,7 @@ END ALGORITHM</code></pre>
           </h3>
           <p class="artifact-meta">Module 4 Workshop &bull; Data Representation &bull; Positional Number Systems</p>
           <figure>
-            <ul>
+            <ul style="text-align: left;">
               <li><code>1010 1100<sub>2</sub></code> = <code>172<sub>10</sub></code> = <code>AC<sub>16</sub></code></li>
               <li><code>1111 0000<sub>2</sub></code> = <code>240<sub>10</sub></code> = <code>F0<sub>16</sub></code></li>
               <li><code>0011 1001<sub>2</sub></code> = <code>57<sub>10</sub></code> = <code>39<sub>16</sub></code></li>
@@ -266,7 +288,7 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </h3>
           <p class="artifact-meta">Module 7 Exercise &bull; Web Security &bull; TLS &amp; Browser DevTools</p>
           <figure>
-            <ul>
+            <ul style="text-align: left;">
               <li><strong>Browser Check:</strong> Verified the padlock icon is present and the URL uses the <code>https://</code> scheme.</li>
               <li><strong>Certificate:</strong> Inspected the TLS certificate issued to GitHub Pages to confirm the connection is encrypted.</li>
               <li><strong>Network Tab:</strong> Used browser DevTools to verify that all assets (CSS, images) load securely over HTTPS without mixed-content warnings.</li>
@@ -288,7 +310,7 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </h3>
           <p class="artifact-meta">Security Checklist &bull; Web Hygiene &bull; Tabnabbing &amp; PII Protection</p>
           <figure>
-            <ul>
+            <ul style="text-align: left;">
               <li><strong>PII check:</strong> Verified zero full street addresses, phone numbers, birthdays, or student IDs across all six HTML pages.</li>
               <li><strong>External link safety:</strong> Added <code>rel="noopener noreferrer"</code> to every link using <code>target="_blank"</code>.</li>
               <li><strong>Form hygiene:</strong> Confirmed explicit <code>&lt;label for="..."&gt;</code> pairings and <code>required</code> attributes on <code>contact.html</code>.</li>
@@ -321,7 +343,7 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </h3>
           <p class="artifact-meta">Self-directed Project &bull; CSS Design Tokens &bull; Accessibility-First Theming</p>
           <figure>
-            <ul>
+            <ul style="text-align: left;">
               <li><strong>Before:</strong> teal primary <code>#0b5563</code>, white background, system sans-serif font.</li>
               <li><strong>After:</strong> glowing blue <code>#4db8ff</code>, midnight blue background <code>#0a1224</code>, Fira Code type stack.</li>
               <li><strong>Constant:</strong> the HTML never changed &mdash; only the <code>:root</code> tokens and font variables.</li>
@@ -343,7 +365,7 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </h3>
           <p class="artifact-meta">Self-directed Project &bull; WCAG 2.2 &bull; Focus Visibility &amp; Skip Links</p>
           <figure>
-            <ul>
+            <ul style="text-align: left;">
               <li><strong>Skip link:</strong> Hidden until focused, then pinned to the top with an ink-on-blue style that clears 13:1 contrast.</li>
               <li><strong>Focus ring:</strong> A 3&nbsp;px orange <code>:focus-visible</code> outline on every link, button, input, and textarea &mdash; visible against the dark base.</li>
               <li><strong>Verification:</strong> Tabbed and Shift+Tabbed through all six pages, checking the ring on each interactive element.</li>
@@ -352,6 +374,30 @@ git commit -m "feat: scaffold six-page portfolio"</code></pre>
           </figure>
           <p><strong>What I did:</strong> After switching to a dark palette, I retuned the skip link and focus ring so both remain high-contrast, then tested every page with keyboard navigation only.</p>
           <p><strong>What I learned:</strong> A theme change silently breaks focus visibility if you don't retest it &mdash; accessible design is a check, not a one-time feature.</p>
+        </article>
+
+        <!-- NEW LIVE SITE CARD -->
+        <article class="card">
+          <h3>
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M9 21V9"></path>
+            </svg>
+            Live Site Deployment on GitHub Pages
+          </h3>
+          <p class="artifact-meta">Deployment &bull; GitHub Pages &bull; Static Hosting</p>
+          <figure>
+            <img
+              src="assets/images/site-tour.gif"
+              alt="Animation showing the live Midnight Blue portfolio scrolling"
+              width="800"
+              height="450"
+            >
+            <figcaption>The final live portfolio deployed and verified on GitHub Pages.</figcaption>
+          </figure>
+          <p><strong>What I did:</strong> I configured the GitHub repository settings to deploy from the <code>main</code> branch, waited for the build to complete, and verified that all relative links and assets worked correctly on the live URL.</p>
+          <p><strong>What I learned:</strong> Case sensitivity matters on Linux servers, so I learned to use <code>git mv</code> to fix any uppercase file extensions that would have caused 404 errors on the live site.</p>
         </article>
       </div>
     </section>
