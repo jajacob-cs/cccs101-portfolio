@@ -70,9 +70,11 @@ img {
   display: block;
 }
 
+/* THIS IS THE FIX: Forces all headings to align left */
 h1, h2, h3 {
   font-family: var(--font-display);
   letter-spacing: -0.01em;
+  text-align: left;
 }
 
 h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; color: var(--color-text); }
@@ -83,7 +85,7 @@ a { color: var(--color-primary); }
 a:hover { color: var(--color-primary-hover); text-decoration-thickness: 3px; }
 
 dt { font-weight: 700; color: var(--color-text); }
-dd { margin: 0 0 0.75rem; color: var(--color-text); }
+dd { margin: 0 0 0.75rem; color: var(--color-text); text-align: left; }
 
 strong { color: var(--color-text); font-weight: 700; }
 
