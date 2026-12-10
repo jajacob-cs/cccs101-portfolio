@@ -20,7 +20,7 @@
 
   /* --- Text --- */
   --color-text: #e2e8f0;           /* Crisp off-white text */
-  --color-muted: #8b9bb4;          /* Muted blue-gray text */
+  --color-muted: #b0c2d6;          /* Brighter blue-gray text for WCAG contrast */
 
   /* --- Focus ring / Warnings --- */
   --color-focus: #ff7a1a;          /* Kept orange for high contrast warnings/focus */
