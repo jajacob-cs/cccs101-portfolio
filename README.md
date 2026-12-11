@@ -26,11 +26,12 @@
 - `assets/images/client-server-diagram.svg`: Client-server HTTPS request and GitHub Pages asset delivery diagram.
 - `assets/images/site-tour.gif`: Final looping tour of the live homepage.
 
-## Quality Assurance & Release (`v2.3`)
+## Quality Assurance & Release (`v2.4`)
 - **HTML & CSS Validation:** All 6 HTML pages and `css/style.css` pass the W3C Nu Html Checker and CSS Validation Service with zero errors.
-- **Accessibility:** Lighthouse Accessibility audit on the live home page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content and skip-to-footer links with explicit ARIA labels, labeled form controls, visible keyboard focus indicators, and screen-reader-only text for icon-only navigation).
+- **Accessibility:** Lighthouse Accessibility audit on the live home page and contact page scored **100/100** (WCAG AA contrast, semantic landmarks, skip-to-content and skip-to-footer links with explicit ARIA labels, labeled form controls, visible keyboard focus indicators, accessible button names, and screen-reader-only text for icon-only navigation). 
+- **SEO:** Lighthouse SEO audit scored **100/100**.
 - **Responsive Design:** Tested across desktop (`1280 px`), tablet (`768 px`), mobile (`375 px`), and narrow mobile (`320 px`) viewports with zero horizontal overflow.
-- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v2.3`.
+- **Peer Review & Release Tag:** Incorporated peer review refinements and tagged the final release as `v2.4`.
 
 ## Changelog
 - **v1.2** — Initial release; peer review incorporated.
@@ -45,3 +46,4 @@
 - **v2.1** — Final UI polish: added a custom themed scrollbar, glowing header/footer borders, smooth form transitions, and profile photo tooltips.
 - **v2.2** — Updated the `site-tour.gif` to reflect the final visual theme.
 - **v2.3** — Accessibility overhaul: added explicit `aria-label` attributes to all navigation and skip links, improved the muted text contrast to `#b0c2d6`, and removed non-standard `tabindex` to achieve a perfect 100/100 Lighthouse Accessibility score.
+- **v2.4** — Final accessibility fix: resolved the "Buttons do not have an accessible name" error by updating the contact form submit button structure, verified the complete removal of positive `tabindex` values, and confirmed a perfect 100/100 on Lighthouse Accessibility and SEO.
